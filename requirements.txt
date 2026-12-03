@@ -1,0 +1,9 @@
+vnfinancialdata>=0.1.2
+pandas>=2.2
+numpy
+openpyxl
+scikit-learn>=1.4
+xgboost>=2.0
+matplotlib
+streamlit>=1.50
+plotly>=5.20

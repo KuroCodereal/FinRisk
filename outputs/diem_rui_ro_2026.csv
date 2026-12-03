@@ -1,0 +1,631 @@
+﻿ticker,year,score,actual,kind,company,exchange,icb2,Cluster,target_year,percentile
+KPF,2025,0.9460157,,Dự báo,Đầu tư Tài sản KOJI,HOSE,Xây dựng và Vật liệu,0,2026,1.0
+NRC,2025,0.9258633,,Dự báo,Tập đoàn Danh Khôi,HNX,Bất động sản,1,2026,0.9984126984126984
+GKM,2025,0.8874729,,Dự báo,Khang Minh Group,HNX,Xây dựng và Vật liệu,1,2026,0.9968253968253968
+CET,2025,0.8863714,,Dự báo,HTC Holding ,HNX,Hàng cá nhân & Gia dụng,1,2026,0.9952380952380953
+AGM,2025,0.8814024,,Dự báo,XNK An Giang,HOSE,Thực phẩm và đồ uống,1,2026,0.9936507936507937
+LCD,2025,0.82460505,,Dự báo,Thí nghiệm cơ điện,HNX,Xây dựng và Vật liệu,1,2026,0.9920634920634921
+API,2025,0.8192794,,Dự báo,Đầu tư Châu Á - Thái Bình Dương,HNX,Bất động sản,1,2026,0.9904761904761905
+ABS,2025,0.79882073,,Dự báo,DV Nông nghiệp Bình Thuận,HOSE,Hóa chất,1,2026,0.9888888888888889
+CVN,2025,0.78544223,,Dự báo,Vinam Group,HNX,Y tế,1,2026,0.9873015873015873
+CTP,2025,0.7704899,,Dự báo,Hoà Bình Takara,HNX,Thực phẩm và đồ uống,0,2026,0.9857142857142858
+NBB,2025,0.7678305,,Dự báo,577 CORP,HOSE,Bất động sản,1,2026,0.9841269841269841
+FIR,2025,0.758089,,Dự báo,Địa ốc First Real,HOSE,Bất động sản,1,2026,0.9825396825396825
+TSC,2025,0.7532711,,Dự báo,Kỹ thuật NN Cần Thơ,HOSE,Hóa chất,1,2026,0.9809523809523809
+DTL,2025,0.751335,,Dự báo,Đại Thiên Lộc,HOSE,Tài nguyên Cơ bản,1,2026,0.9793650793650793
+MCO,2025,0.73359764,,Dự báo,BDC Việt Nam,HNX,Xây dựng và Vật liệu,1,2026,0.9777777777777777
+IDJ,2025,0.72625923,,Dự báo,Đầu tư IDJ Việt Nam,HNX,Bất động sản,1,2026,0.9761904761904762
+HID,2025,0.7204777,,Dự báo,Halcom Vietnam,HOSE,Xây dựng và Vật liệu,1,2026,0.9746031746031746
+SMT,2025,0.72045135,,Dự báo,SAMETEL,HNX,Công nghệ Thông tin,1,2026,0.973015873015873
+VRC,2025,0.7140619,,Dự báo,Bất động sản và Đầu tư VRC,HOSE,Bất động sản,1,2026,0.9714285714285714
+CCL,2025,0.71186084,,Dự báo,ĐT & PT Đô thị Dầu khí Cửu Long,HOSE,Bất động sản,1,2026,0.9698412698412698
+JVC,2025,0.6955094,,Dự báo,Đầu tư và Phát triển Y tế Việt Nhật,HOSE,Y tế,1,2026,0.9682539682539683
+TCR,2025,0.6907631,,Dự báo,Gốm sứ TAICERA,HOSE,Xây dựng và Vật liệu,1,2026,0.9666666666666667
+PSH,2025,0.6826991,,Dự báo,TMại ĐT Dầu khí Nam Sông Hậu,HOSE,"Điện, nước & xăng dầu khí đốt",1,2026,0.9650793650793651
+SPM,2025,0.6715119,,Dự báo,S.P.M CORP,HOSE,Y tế,0,2026,0.9634920634920635
+HEV,2025,0.6664846,,Dự báo,Sách Đại học - Dạy nghề,HNX,Truyền thông,2,2026,0.9619047619047619
+SDA,2025,0.6642419,,Dự báo,XKLĐ Sông Đà,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.9603174603174603
+SBV,2025,0.6637605,,Dự báo,Siam Brothers Việt Nam,HOSE,Bán lẻ,1,2026,0.9587301587301588
+KOS,2025,0.6458122,,Dự báo,Công ty KOSY,HOSE,Bất động sản,1,2026,0.9571428571428572
+SRA,2025,0.6442186,,Dự báo,SARA Việt Nam,HNX,Công nghệ Thông tin,1,2026,0.9555555555555556
+VTV,2025,0.6437947,,Dự báo,Năng lượng và Môi trường VICEM,HNX,Xây dựng và Vật liệu,1,2026,0.953968253968254
+DDG,2025,0.6362812,,Dự báo,Đầu tư CN XNK Đông Dương,HNX,"Điện, nước & xăng dầu khí đốt",1,2026,0.9523809523809523
+TNT,2025,0.6350478,,Dự báo,Tập đoàn TNT,HOSE,Tài nguyên Cơ bản,1,2026,0.9507936507936507
+HAS,2025,0.6326765,,Dự báo,Hacisco,HOSE,Xây dựng và Vật liệu,1,2026,0.9492063492063492
+DCL,2025,0.6265613,,Dự báo,Dược phẩm Cửu Long,HOSE,Y tế,1,2026,0.9476190476190476
+TNI,2025,0.62565887,,Dự báo,Tập đoàn Thành Nam,HOSE,Tài nguyên Cơ bản,1,2026,0.946031746031746
+HAP,2025,0.62424827,,Dự báo,Tập đoàn Hapaco,HOSE,Tài nguyên Cơ bản,1,2026,0.9444444444444444
+ST8,2025,0.6238547,,Dự báo,Tập đoàn ST8,HOSE,Công nghệ Thông tin,0,2026,0.9428571428571428
+NO1,2025,0.6139229,,Dự báo,Tâp đoàn 911,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.9412698412698413
+HVX,2025,0.61288315,,Dự báo,Xi măng Vicem Hải Vân,HOSE,Xây dựng và Vật liệu,1,2026,0.9396825396825397
+VPH,2025,0.6123285,,Dự báo,Vạn Phát Hưng,HOSE,Bất động sản,1,2026,0.9380952380952381
+CMS,2025,0.6064757,,Dự báo,Tập đoàn CMH Việt Nam,HNX,Xây dựng và Vật liệu,1,2026,0.9365079365079365
+PNC,2025,0.6042674,,Dự báo,Văn hóa Phương Nam,HOSE,Truyền thông,1,2026,0.9349206349206349
+DAE,2025,0.6003985,,Dự báo,Sách Giáo dục Đà Nẵng,HNX,Truyền thông,0,2026,0.9333333333333333
+SSM,2025,0.59646046,,Dự báo,Kết cấu Thép VNECO,HNX,Tài nguyên Cơ bản,1,2026,0.9317460317460318
+PIT,2025,0.5921955,,Dự báo,XNK PETROLIMEX,HOSE,Bán lẻ,1,2026,0.9301587301587302
+SGD,2025,0.59182656,,Dự báo,Sách GD TP.HCM,HNX,Truyền thông,0,2026,0.9285714285714286
+PCG,2025,0.5868026,,Dự báo,Đầu tư PT Gas Đô thị,HNX,"Điện, nước & xăng dầu khí đốt",1,2026,0.926984126984127
+RCL,2025,0.5862048,,Dự báo,Địa Ốc Chợ Lớn,HNX,Bất động sản,1,2026,0.9253968253968254
+AMV,2025,0.57685846,,Dự báo,Dược-TB Y tế Việt Mỹ,HNX,Y tế,1,2026,0.9238095238095239
+VTJ,2025,0.57209045,,Dự báo,TM và Đầu tư VINATABA,HNX,Hàng cá nhân & Gia dụng,0,2026,0.9222222222222223
+NVL,2025,0.5719995,,Dự báo,Novaland,HOSE,Bất động sản,1,2026,0.9206349206349206
+CAG,2025,0.56894696,,Dự báo,Cảng An Giang,HNX,Hàng & Dịch vụ Công nghiệp,2,2026,0.919047619047619
+KMR,2025,0.5655564,,Dự báo,MIRAE,HOSE,Hàng cá nhân & Gia dụng,1,2026,0.9174603174603174
+CKG,2025,0.5397962,,Dự báo,Xây dựng Kiên Giang,HOSE,Bất động sản,1,2026,0.9158730158730158
+HLD,2025,0.5367418,,Dự báo,Bất động sản HUDLAND,HNX,Bất động sản,1,2026,0.9142857142857143
+NDX,2025,0.52528685,,Dự báo,Phát triển Nhà Đà Nẵng,HNX,Xây dựng và Vật liệu,1,2026,0.9126984126984127
+SGR,2025,0.5132775,,Dự báo,Địa ốc Sài Gòn,HOSE,Bất động sản,1,2026,0.9111111111111111
+STK,2025,0.5066179,,Dự báo,Sợi Thế Kỷ,HOSE,Hàng cá nhân & Gia dụng,1,2026,0.9095238095238095
+PGN,2025,0.50342816,,Dự báo,Phụ Gia Nhựa,HNX,Hóa chất,1,2026,0.9079365079365079
+ITQ,2025,0.4971972,,Dự báo,Tập đoàn Thiên Quang,HNX,Tài nguyên Cơ bản,1,2026,0.9063492063492063
+VC7,2025,0.49465886,,Dự báo,BGI Group,HNX,Xây dựng và Vật liệu,1,2026,0.9047619047619048
+TTH,2025,0.49071464,,Dự báo,TM và DV Tiến Thành,HNX,Tài nguyên Cơ bản,1,2026,0.9031746031746032
+ACL,2025,0.48775592,,Dự báo,Thủy sản CL An Giang,HOSE,Thực phẩm và đồ uống,1,2026,0.9015873015873016
+HKT,2025,0.4855593,,Dự báo,Đầu tư QP Xanh,HNX,Thực phẩm và đồ uống,2,2026,0.9
+VC1,2025,0.4838936,,Dự báo,Xây dựng số 1,HNX,Xây dựng và Vật liệu,1,2026,0.8984126984126984
+UNI,2025,0.47479662,,Dự báo,Đầu tư và Phát triển Sao Mai Việt,HNX,Công nghệ Thông tin,1,2026,0.8968253968253969
+INC,2025,0.47363392,,Dự báo,Tư vấn Đầu tư IDICO,HNX,Xây dựng và Vật liệu,0,2026,0.8952380952380953
+VID,2025,0.46639797,,Dự báo,Viễn Đông,HOSE,Tài nguyên Cơ bản,1,2026,0.8936507936507937
+SRC,2025,0.46099687,,Dự báo,Cao su Sao Vàng,HOSE,Ô tô và phụ tùng,1,2026,0.8920634920634921
+DST,2025,0.45915753,,Dự báo,Đầu tư Sao Thăng Long,HNX,Truyền thông,2,2026,0.8904761904761904
+MIC,2025,0.45166403,,Dự báo,Khoáng sản Quảng Nam,HNX,Tài nguyên Cơ bản,1,2026,0.8888888888888888
+ATS,2025,0.44915667,,Dự báo,Tập đoàn Đầu tư ATS,HNX,Du lịch và Giải trí,0,2026,0.8873015873015873
+HCD,2025,0.44219887,,Dự báo,SX và Thương mại HCD,HOSE,Hóa chất,1,2026,0.8857142857142857
+DTA,2025,0.4405888,,Dự báo,BĐS Đệ Tam,HOSE,Bất động sản,1,2026,0.8841269841269841
+BAF,2025,0.43701237,,Dự báo,Nông nghiệp BAF Việt Nam,HOSE,Thực phẩm và đồ uống,1,2026,0.8825396825396825
+DIH,2025,0.4317187,,Dự báo,PT Xây dựng Hội An,HNX,Xây dựng và Vật liệu,1,2026,0.8809523809523809
+AAV,2025,0.42651957,,Dự báo,Việt Tiên Sơn Địa ốc,HNX,Bất động sản,1,2026,0.8793650793650793
+V21,2025,0.42383283,,Dự báo,Vinaconex 21,HNX,Bất động sản,1,2026,0.8777777777777778
+TNH,2025,0.41959646,,Dự báo,Tập đoàn Bệnh viện TNH,HOSE,Y tế,1,2026,0.8761904761904762
+HQC,2025,0.41936055,,Dự báo,Địa ốc Hoàng Quân,HOSE,Bất động sản,1,2026,0.8746031746031746
+ITC,2025,0.41416267,,Dự báo,Đầu tư kinh doanh Nhà,HOSE,Bất động sản,1,2026,0.873015873015873
+PTD,2025,0.41338456,,Dự báo,Thiết kế-XD-TM Phúc Thịnh,HNX,Xây dựng và Vật liệu,1,2026,0.8714285714285714
+CTD,2025,0.40669432,,Dự báo,Xây dựng Coteccons,HOSE,Xây dựng và Vật liệu,1,2026,0.8698412698412699
+DRH,2025,0.40464258,,Dự báo,DRH Holdings,HOSE,Bất động sản,1,2026,0.8682539682539683
+KSD,2025,0.4007347,,Dự báo,Đầu tư DNA,HNX,Hàng cá nhân & Gia dụng,2,2026,0.8666666666666667
+SCI,2025,0.39639786,,Dự báo,SCI E&C,HNX,Xây dựng và Vật liệu,1,2026,0.8650793650793651
+FID,2025,0.39248,,Dự báo,Đầu tư và PT doanh nghiệp VN,HNX,Xây dựng và Vật liệu,1,2026,0.8634920634920635
+ACC,2025,0.38927677,,Dự báo,Đầu tư và XD Bình Dương ACC,HOSE,Xây dựng và Vật liệu,1,2026,0.861904761904762
+SHN,2025,0.37890062,,Dự báo,Đầu tư Tổng hợp Hà Nội,HNX,Tài nguyên Cơ bản,1,2026,0.8603174603174604
+PDR,2025,0.37814963,,Dự báo,BĐS Phát Đạt,HOSE,Bất động sản,1,2026,0.8587301587301587
+VMC,2025,0.37558836,,Dự báo,VIMECO,HNX,Xây dựng và Vật liệu,1,2026,0.8571428571428571
+DL1,2025,0.37052718,,Dự báo,Tập đoàn Alpha 7,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.8555555555555555
+DAH,2025,0.3687761,,Dự báo,Tập đoàn Khách sạn Đông Á,HOSE,Du lịch và Giải trí,1,2026,0.8539682539682539
+SVD,2025,0.3686488,,Dự báo,Đầu tư & Thương mại Vũ Đăng,HOSE,Hàng cá nhân & Gia dụng,1,2026,0.8523809523809524
+C69,2025,0.3628708,,Dự báo,Xây dựng 1369,HNX,Xây dựng và Vật liệu,1,2026,0.8507936507936508
+GTA,2025,0.3594063,,Dự báo,Gỗ Thuận An,HOSE,Tài nguyên Cơ bản,1,2026,0.8492063492063492
+TTF,2025,0.3592617,,Dự báo,Gỗ Trường Thành,HOSE,Tài nguyên Cơ bản,1,2026,0.8476190476190476
+BPC,2025,0.3585536,,Dự báo,Bao bì Bỉm Sơn,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.846031746031746
+HSL,2025,0.35352695,,Dự báo,Thực phẩm Hồng Hà,HOSE,Thực phẩm và đồ uống,1,2026,0.8444444444444444
+MEL,2025,0.35268664,,Dự báo,Thép Mê Lin,HNX,Tài nguyên Cơ bản,1,2026,0.8428571428571429
+TDT,2025,0.34880728,,Dự báo,Đầu tư và Phát triển TDT,HNX,Hàng cá nhân & Gia dụng,1,2026,0.8412698412698413
+VPG,2025,0.34697732,,Dự báo,Đầu tư TMại XNK Việt Phát,HOSE,Tài nguyên Cơ bản,1,2026,0.8396825396825397
+SFG,2025,0.34250295,,Dự báo,Phân bón Miền Nam,HOSE,Hóa chất,1,2026,0.8380952380952381
+VE1,2025,0.33937487,,Dự báo,VNECO 1,HNX,Xây dựng và Vật liệu,0,2026,0.8365079365079365
+SJE,2025,0.3379983,,Dự báo,Sông Đà 11,HNX,Xây dựng và Vật liệu,1,2026,0.834920634920635
+HAX,2025,0.33649573,,Dự báo,Ô tô Hàng Xanh,HOSE,Ô tô và phụ tùng,1,2026,0.8333333333333334
+HU1,2025,0.33081025,,Dự báo,Xây dựng HUD1,HOSE,Xây dựng và Vật liệu,1,2026,0.8317460317460318
+SMA,2025,0.33075124,,Dự báo,Thiết bị Phụ tùng Sài Gòn,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.8301587301587302
+CJC,2025,0.3270589,,Dự báo,Cơ điện Miền Trung,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.8285714285714286
+SDG,2025,0.32679725,,Dự báo,Sadico Cần Thơ,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.8269841269841269
+TJC,2025,0.32241982,,Dự báo,Dịch vụ Vận tải và Thương mại,HNX,Hàng & Dịch vụ Công nghiệp,2,2026,0.8253968253968254
+PEN,2025,0.31978825,,Dự báo,Xây lắp III Petrolimex,HNX,Xây dựng và Vật liệu,1,2026,0.8238095238095238
+SHA,2025,0.31966513,,Dự báo,Sơn Hà Sài Gòn,HOSE,Tài nguyên Cơ bản,1,2026,0.8222222222222222
+CX8,2025,0.316665,,Dự báo,Constrexim số 8,HNX,Xây dựng và Vật liệu,1,2026,0.8206349206349206
+DQC,2025,0.3160623,,Dự báo,Tập đoàn Điện Quang,HOSE,Hàng cá nhân & Gia dụng,1,2026,0.819047619047619
+ELC,2025,0.3158213,,Dự báo,ELCOM,HOSE,Công nghệ Thông tin,1,2026,0.8174603174603174
+CAR,2025,0.31533384,,Dự báo,Tập đoàn Giáo dục Trí Việt,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.8158730158730159
+AAM,2025,0.3131283,,Dự báo,Thủy sản Mekong,HOSE,Thực phẩm và đồ uống,2,2026,0.8142857142857143
+TPC,2025,0.3082366,,Dự báo,Nhựa Tân Đại Hưng,HOSE,Hóa chất,1,2026,0.8126984126984127
+BXH,2025,0.30705747,,Dự báo,Bao bì Xi măng HP,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.8111111111111111
+CCC,2025,0.30547494,,Dự báo,Xây Dựng CDC,HOSE,Xây dựng và Vật liệu,1,2026,0.8095238095238095
+VE3,2025,0.30319053,,Dự báo,Xây dựng điện VNECO 3,HNX,Xây dựng và Vật liệu,1,2026,0.807936507936508
+SHE,2025,0.30155176,,Dự báo,PT Năng Lượng Sơn Hà,HNX,Hàng cá nhân & Gia dụng,1,2026,0.8063492063492064
+ASM,2025,0.29431218,,Dự báo,Tập đoàn Sao Mai,HOSE,Thực phẩm và đồ uống,1,2026,0.8047619047619048
+VE4,2025,0.29382712,,Dự báo,Xây dựng điện VNECO4,HNX,Xây dựng và Vật liệu,1,2026,0.8031746031746032
+KHG,2025,0.28886923,,Dự báo,Tập đoàn Khải Hoàn Land,HOSE,Bất động sản,1,2026,0.8015873015873016
+HPX,2025,0.28565732,,Dự báo,Đầu tư Hải Phát,HOSE,Bất động sản,1,2026,0.8
+NSH,2025,0.28536057,,Dự báo,Nhôm Sông Hồng,HNX,Tài nguyên Cơ bản,1,2026,0.7984126984126985
+VC2,2025,0.28355265,,Dự báo,Đầu tư và Xây dựng VINA2,HNX,Xây dựng và Vật liệu,1,2026,0.7968253968253968
+LGL,2025,0.28030154,,Dự báo,Long Giang Land,HOSE,Bất động sản,1,2026,0.7952380952380952
+PV2,2025,0.27992514,,Dự báo,Đầu tư PV2,HNX,Bất động sản,0,2026,0.7936507936507936
+TLH,2025,0.27872944,,Dự báo,Thép Tiến Lên,HOSE,Tài nguyên Cơ bản,1,2026,0.792063492063492
+C32,2025,0.27453154,,Dự báo,CIC39,HOSE,Xây dựng và Vật liệu,1,2026,0.7904761904761904
+TEG,2025,0.27439055,,Dự báo,TECGROUP,HOSE,Bất động sản,0,2026,0.7888888888888889
+NBP,2025,0.2742652,,Dự báo,Nhiệt điện Ninh Bình,HNX,"Điện, nước & xăng dầu khí đốt",0,2026,0.7873015873015873
+TIG,2025,0.27390632,,Dự báo,Tập đoàn Đầu tư Thăng Long,HNX,Bất động sản,1,2026,0.7857142857142857
+VHM,2025,0.27348346,,Dự báo,Vinhomes,HOSE,Bất động sản,1,2026,0.7841269841269841
+SD9,2025,0.2685438,,Dự báo,Sông Đà 9,HNX,Xây dựng và Vật liệu,1,2026,0.7825396825396825
+PVB,2025,0.2638499,,Dự báo,Bọc ống Dầu khí Việt Nam,HNX,Dầu khí,1,2026,0.780952380952381
+DPG,2025,0.26317775,,Dự báo,Tập đoàn Đạt Phương,HOSE,Xây dựng và Vật liệu,1,2026,0.7793650793650794
+DS3,2025,0.26289493,,Dự báo,Quản lý Đường sông số 3,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.7777777777777778
+CTF,2025,0.26080078,,Dự báo,City Auto,HOSE,Ô tô và phụ tùng,1,2026,0.7761904761904762
+NTL,2025,0.25705782,,Dự báo,Đô thị Từ Liêm,HOSE,Bất động sản,0,2026,0.7746031746031746
+VC9,2025,0.25660217,,Dự báo,Xây dựng số 9,HNX,Xây dựng và Vật liệu,1,2026,0.773015873015873
+D11,2025,0.25501716,,Dự báo,Địa ốc 11,HNX,Bất động sản,1,2026,0.7714285714285715
+CEO,2025,0.25449485,,Dự báo,Tập đoàn CEO,HNX,Bất động sản,1,2026,0.7698412698412699
+L40,2025,0.2532982,,Dự báo,Đầu tư và Xây dựng 40,HNX,Xây dựng và Vật liệu,0,2026,0.7682539682539683
+HMC,2025,0.2529769,,Dự báo,Kim khí TP.HCM,HOSE,Tài nguyên Cơ bản,1,2026,0.7666666666666667
+DTG,2025,0.25035056,,Dự báo,Dược phẩm Tipharco,HNX,Y tế,0,2026,0.765079365079365
+PGT,2025,0.2493396,,Dự báo,PGT Holdings,HNX,Du lịch và Giải trí,0,2026,0.7634920634920634
+L14,2025,0.24596941,,Dự báo,Licogi 14,HNX,Xây dựng và Vật liệu,0,2026,0.7619047619047619
+S55,2025,0.24570371,,Dự báo,Sông Đà 505,HNX,Xây dựng và Vật liệu,1,2026,0.7603174603174603
+HSG,2025,0.24520718,,Dự báo,Tập đoàn Hoa Sen,HOSE,Tài nguyên Cơ bản,1,2026,0.7587301587301587
+TTC,2025,0.24289547,,Dự báo,Gạch men Thanh Thanh,HNX,Xây dựng và Vật liệu,0,2026,0.7571428571428571
+FIT,2025,0.2424451,,Dự báo,Tập đoàn F.I.T,HOSE,Y tế,1,2026,0.7555555555555555
+BMC,2025,0.24132629,,Dự báo,Khoáng sản Bình Định,HOSE,Tài nguyên Cơ bản,2,2026,0.753968253968254
+BBS,2025,0.24062887,,Dự báo,Bao bì Xi măng Bút Sơn,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.7523809523809524
+HVH,2025,0.23910122,,Dự báo,Đầu tư và Công nghệ HVC,HOSE,Xây dựng và Vật liệu,1,2026,0.7507936507936508
+ALT,2025,0.23852214,,Dự báo,Văn hóa Tân Bình,HNX,Truyền thông,1,2026,0.7492063492063492
+CAN,2025,0.2364509,,Dự báo,Đồ hộp Hạ Long,HNX,Thực phẩm và đồ uống,1,2026,0.7476190476190476
+SBG,2025,0.23496285,,Dự báo,Tập Đoàn Cơ Khí Công Nghệ Cao Siba,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.746031746031746
+MBG,2025,0.23260044,,Dự báo,Tập đoàn MBG,HNX,Xây dựng và Vật liệu,0,2026,0.7444444444444445
+ADC,2025,0.23134948,,Dự báo,Mĩ thuật và Truyền thông,HNX,Truyền thông,1,2026,0.7428571428571429
+VIC,2025,0.22935255,,Dự báo,VinGroup,HOSE,Bất động sản,1,2026,0.7412698412698413
+DAD,2025,0.2265518,,Dự báo,Phát triển GD Đà Nẵng,HNX,Truyền thông,1,2026,0.7396825396825397
+VHE,2025,0.22441304,,Dự báo,Dược liệu và Thực phẩm VN,HNX,Y tế,1,2026,0.7380952380952381
+BNA,2025,0.21724144,,Dự báo,Tập đoàn Đầu tư Bảo Ngọc,HNX,Thực phẩm và đồ uống,1,2026,0.7365079365079366
+VNG,2025,0.21720697,,Dự báo,DL Thành Thành Công,HOSE,Du lịch và Giải trí,1,2026,0.734920634920635
+PSC,2025,0.21680266,,Dự báo,Vận tải Petrolimex SG,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.7333333333333333
+TYA,2025,0.21503562,,Dự báo,Dây và Cáp điện Taya,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.7317460317460317
+LSS,2025,0.21417165,,Dự báo,Mía đường Lam Sơn,HOSE,Thực phẩm và đồ uống,1,2026,0.7301587301587301
+NHC,2025,0.21400715,,Dự báo,Gạch ngói Nhị Hiệp,HNX,Xây dựng và Vật liệu,0,2026,0.7285714285714285
+CRC,2025,0.21258265,,Dự báo,Create Capital Việt Nam,HOSE,Xây dựng và Vật liệu,1,2026,0.726984126984127
+SJS,2025,0.20696786,,Dự báo,SJ Group,HOSE,Bất động sản,1,2026,0.7253968253968254
+IDI,2025,0.20640187,,Dự báo,Đầu tư và PT Đa Quốc Gia,HOSE,Thực phẩm và đồ uống,1,2026,0.7238095238095238
+SRF,2025,0.20538141,,Dự báo,SEAREFICO,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.7222222222222222
+SGT,2025,0.20528531,,Dự báo,Sài Gòn Telecom,HOSE,Công nghệ Thông tin,1,2026,0.7206349206349206
+ICT,2025,0.2040398,,Dự báo,Viễn thông - Tin học Bưu điện,HOSE,Công nghệ Thông tin,1,2026,0.719047619047619
+HDA,2025,0.2039509,,Dự báo,Hãng sơn Đông Á,HNX,Xây dựng và Vật liệu,0,2026,0.7174603174603175
+VLA,2025,0.20131978,,Dự báo,PT Công nghệ Văn Lang,HNX,Công nghệ Thông tin,2,2026,0.7158730158730159
+PPY,2025,0.19913958,,Dự báo,Xăng dầu dầu khí Phú Yên,HNX,"Điện, nước & xăng dầu khí đốt",1,2026,0.7142857142857143
+HHC,2025,0.19900055,,Dự báo,Bánh kẹo Hải Hà,HNX,Thực phẩm và đồ uống,1,2026,0.7126984126984127
+NKG,2025,0.19892591,,Dự báo,Thép Nam Kim,HOSE,Tài nguyên Cơ bản,1,2026,0.7111111111111111
+CII,2025,0.19773985,,Dự báo,Hạ tầng Kỹ thuật TP.HCM,HOSE,Xây dựng và Vật liệu,1,2026,0.7095238095238096
+CRE,2025,0.1949255,,Dự báo,Bất động sản Thế Kỷ,HOSE,Bất động sản,1,2026,0.707936507936508
+CLM,2025,0.19424948,,Dự báo,Xuất nhập khẩu Than - Vinacomin,HNX,Tài nguyên Cơ bản,1,2026,0.7063492063492064
+CDC,2025,0.1932906,,Dự báo,Chương Dương Corp,HOSE,Xây dựng và Vật liệu,1,2026,0.7047619047619048
+ASP,2025,0.193288,,Dự báo,Dầu khí An Pha,HOSE,"Điện, nước & xăng dầu khí đốt",1,2026,0.7031746031746032
+KTS,2025,0.19255054,,Dự báo,Đường Kon Tum,HNX,Thực phẩm và đồ uống,1,2026,0.7015873015873015
+TVT,2025,0.19203307,,Dự báo,May Việt Thắng,HOSE,Hàng cá nhân & Gia dụng,1,2026,0.7
+AAT,2025,0.19185115,,Dự báo,Tập đoàn Tiên Sơn Thanh Hóa,HOSE,Hàng cá nhân & Gia dụng,1,2026,0.6984126984126984
+DXS,2025,0.19105804,,Dự báo,Dịch vụ BĐS Đất Xanh,HOSE,Bất động sản,1,2026,0.6968253968253968
+THT,2025,0.19070894,,Dự báo,Than Hà Tu,HNX,Tài nguyên Cơ bản,1,2026,0.6952380952380952
+TKU,2025,0.19031787,,Dự báo,Công nghiệp Tung Kuang,HNX,Tài nguyên Cơ bản,1,2026,0.6936507936507936
+PTL,2025,0.18886282,,Dự báo,Victory Group,HOSE,Bất động sản,1,2026,0.692063492063492
+SPC,2025,0.187573,,Dự báo,BV Thực vật Sài Gòn,HNX,Hóa chất,1,2026,0.6904761904761905
+VTZ,2025,0.18628247,,Dự báo,Nhựa Việt Thành,HNX,Hóa chất,1,2026,0.6888888888888889
+HOM,2025,0.18478727,,Dự báo,Xi măng VICEM Hoàng Mai,HNX,Xây dựng và Vật liệu,1,2026,0.6873015873015873
+TCD,2025,0.18454881,,Dự báo,Tập đoàn Xây dựng Tracodi,HOSE,Xây dựng và Vật liệu,1,2026,0.6857142857142857
+NSC,2025,0.18264827,,Dự báo,Tập đoàn Giống cây trồng Việt Nam,HOSE,Thực phẩm và đồ uống,1,2026,0.6841269841269841
+PVG,2025,0.18181837,,Dự báo,Kinh doanh LPG Việt Nam,HNX,"Điện, nước & xăng dầu khí đốt",1,2026,0.6825396825396826
+PVC,2025,0.17983603,,Dự báo,Hóa chất và Dịch vụ Dầu khí,HNX,Dầu khí,1,2026,0.680952380952381
+NLG,2025,0.1764558,,Dự báo,BĐS Nam Long,HOSE,Bất động sản,1,2026,0.6793650793650794
+DXG,2025,0.176272,,Dự báo,Địa ốc Đất Xanh,HOSE,Bất động sản,1,2026,0.6777777777777778
+ICG,2025,0.17562234,,Dự báo,Xây dựng Sông Hồng,HNX,Xây dựng và Vật liệu,0,2026,0.6761904761904762
+ONE,2025,0.17501795,,Dự báo,Truyền thông Số 1,HNX,Công nghệ Thông tin,1,2026,0.6746031746031746
+NST,2025,0.1749348,,Dự báo,Thuốc lá Ngân Sơn,HNX,Hàng cá nhân & Gia dụng,1,2026,0.6730158730158731
+CIA,2025,0.17491525,,Dự báo,DV Sân Bay Cam Ranh,HNX,Hàng & Dịch vụ Công nghiệp,2,2026,0.6714285714285714
+MAC,2025,0.17451638,,Dự báo,Cung ứng & DVKT Hàng Hải,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.6698412698412698
+HAT,2025,0.1720986,,Dự báo,TM Bia Hà Nội,HNX,Thực phẩm và đồ uống,1,2026,0.6682539682539682
+BKG,2025,0.17014131,,Dự báo,Đầu tư BKG Việt Nam,HOSE,Hàng cá nhân & Gia dụng,0,2026,0.6666666666666666
+TDC,2025,0.16977355,,Dự báo,Becamex TDC,HOSE,Bất động sản,1,2026,0.665079365079365
+LIG,2025,0.16663334,,Dự báo,Licogi 13,HNX,Xây dựng và Vật liệu,1,2026,0.6634920634920635
+VCC,2025,0.16614468,,Dự báo,Vinaconex 25,HNX,Xây dựng và Vật liệu,1,2026,0.6619047619047619
+KSQ,2025,0.1660499,,Dự báo,CNC Capital Việt Nam,HNX,Xây dựng và Vật liệu,2,2026,0.6603174603174603
+SKG,2025,0.16565098,,Dự báo,Tàu Cao tốc Superdong,HOSE,Du lịch và Giải trí,2,2026,0.6587301587301587
+VOS,2025,0.16487128,,Dự báo,Vận tải Biển Việt Nam,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.6571428571428571
+PET,2025,0.16270474,,Dự báo,Dịch vụ Tổng hợp Dầu khí,HOSE,Bán lẻ,1,2026,0.6555555555555556
+ADS,2025,0.16226736,,Dự báo,Dệt sợi DAMSAN,HOSE,Hàng cá nhân & Gia dụng,1,2026,0.653968253968254
+CSC,2025,0.1621592,,Dự báo,Tập đoàn COTANA,HNX,Xây dựng và Vật liệu,1,2026,0.6523809523809524
+AME,2025,0.16158658,,Dự báo,Cơ điện Alphanam,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.6507936507936508
+HCT,2025,0.15987226,,Dự báo,TM - DV - Vận tải Xi măng Hải Phòng ,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.6492063492063492
+PMP,2025,0.15986636,,Dự báo,Bao bì Đạm Phú Mỹ,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.6476190476190476
+LDP,2025,0.15943262,,Dự báo,Dược Lâm Đồng - Ladophar,HNX,Y tế,0,2026,0.6460317460317461
+THD,2025,0.15912251,,Dự báo,Công ty Thaiholdings,HNX,Bất động sản,0,2026,0.6444444444444445
+VNT,2025,0.15899634,,Dự báo,Vận tải ngoại thương,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.6428571428571429
+TTA,2025,0.15710829,,Dự báo,XD và PT Trường Thành,HOSE,"Điện, nước & xăng dầu khí đốt",1,2026,0.6412698412698413
+SVT,2025,0.15697876,,Dự báo,Công nghệ SG Viễn Đông,HOSE,Tài nguyên Cơ bản,0,2026,0.6396825396825396
+PSD,2025,0.15624507,,Dự báo,Phân phối Tổng hợp Dầu khí,HNX,Bán lẻ,1,2026,0.638095238095238
+TDH,2025,0.15552789,,Dự báo,Thủ Đức House,HOSE,Bất động sản,1,2026,0.6365079365079365
+VNE,2025,0.15533382,,Dự báo,Xây dựng điện Việt Nam,HOSE,Xây dựng và Vật liệu,1,2026,0.6349206349206349
+PRC,2025,0.15517579,,Dự báo,Vận tải Portserco,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.6333333333333333
+PAC,2025,0.15486349,,Dự báo,Pin Ắc quy Miền Nam,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.6317460317460317
+AGG,2025,0.15464479,,Dự báo,Bất động sản An Gia,HOSE,Bất động sản,1,2026,0.6301587301587301
+NAF,2025,0.15451592,,Dự báo,Nafoods Group,HOSE,Thực phẩm và đồ uống,1,2026,0.6285714285714286
+KDM,2025,0.15418606,,Dự báo,Tập đoàn GCL,HNX,Xây dựng và Vật liệu,2,2026,0.626984126984127
+HRC,2025,0.15351264,,Dự báo,Cao su Hòa Bình,HOSE,Hóa chất,1,2026,0.6253968253968254
+TSB,2025,0.1530699,,Dự báo,Ắc quy Tia Sáng,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.6238095238095238
+MCF,2025,0.15292348,,Dự báo,Cơ khí và Lương thực Thực phẩm,HNX,Thực phẩm và đồ uống,0,2026,0.6222222222222222
+GIL,2025,0.15257867,,Dự báo,XNK Bình Thạnh,HOSE,Hàng cá nhân & Gia dụng,1,2026,0.6206349206349207
+VCA,2025,0.1524064,,Dự báo,Thép VICASA - VNSTEEL,HOSE,Tài nguyên Cơ bản,2,2026,0.6190476190476191
+VSC,2025,0.15052083,,Dự báo,VICONSHIP,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.6174603174603175
+SVN,2025,0.1485126,,Dự báo,Tập đoàn Vexilla Việt Nam,HNX,Xây dựng và Vật liệu,2,2026,0.6158730158730159
+NAG,2025,0.14813437,,Dự báo,Tập đoàn Nagakawa,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.6142857142857143
+YBM,2025,0.14680041,,Dự báo,Khoáng sản CN Yên Bái,HOSE,Tài nguyên Cơ bản,1,2026,0.6126984126984127
+GMA,2025,0.1444539,,Dự báo,G-Automobile,HNX,Ô tô và phụ tùng,1,2026,0.6111111111111112
+VC3,2025,0.14320044,,Dự báo,Tập đoàn Nam Mê Kông,HNX,Bất động sản,1,2026,0.6095238095238096
+SAM,2025,0.14314379,,Dự báo,SAM Holdings,HOSE,Công nghệ Thông tin,1,2026,0.6079365079365079
+PMG,2025,0.14257324,,Dự báo,ĐT và SX Petro Miền Trung,HOSE,"Điện, nước & xăng dầu khí đốt",1,2026,0.6063492063492063
+DRC,2025,0.14168452,,Dự báo,Cao su Đà Nẵng,HOSE,Ô tô và phụ tùng,1,2026,0.6047619047619047
+MDC,2025,0.14138557,,Dự báo,Than Mông Dương,HNX,Tài nguyên Cơ bản,1,2026,0.6031746031746031
+VTC,2025,0.14092708,,Dự báo,Viễn thông VTC,HNX,Công nghệ Thông tin,1,2026,0.6015873015873016
+VGP,2025,0.13987446,,Dự báo,Cảng Rau Quả,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.6
+DHM,2025,0.1397913,,Dự báo,Khoáng sản Dương Hiếu,HOSE,Tài nguyên Cơ bản,1,2026,0.5984126984126984
+FCN,2025,0.1385366,,Dự báo,FECON CORP,HOSE,Xây dựng và Vật liệu,1,2026,0.5968253968253968
+LM8,2025,0.13825864,,Dự báo,LILAMA 18,HOSE,Xây dựng và Vật liệu,1,2026,0.5952380952380952
+HTN,2025,0.13781023,,Dự báo,Hưng Thịnh Incons,HOSE,Bất động sản,1,2026,0.5936507936507937
+HTV,2025,0.13672331,,Dự báo,Logistics Vicem,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.5920634920634921
+BKC,2025,0.13380843,,Dự báo,Khoáng sản Bắc Kạn,HNX,Tài nguyên Cơ bản,0,2026,0.5904761904761905
+DVM,2025,0.13334464,,Dự báo,Dược liệu Việt Nam,HNX,Y tế,1,2026,0.5888888888888889
+BCE,2025,0.13233039,,Dự báo,XD và GT Bình Dương,HOSE,Xây dựng và Vật liệu,1,2026,0.5873015873015873
+MST,2025,0.13187195,,Dự báo,Đầu tư MST,HNX,Xây dựng và Vật liệu,1,2026,0.5857142857142857
+TTE,2025,0.13104357,,Dự báo,ĐT Năng lượng Trường Thịnh,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.5841269841269842
+GEX,2025,0.12996581,,Dự báo,Tập đoàn Gelex,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.5825396825396826
+SSC,2025,0.12777954,,Dự báo,Giống cây trồng Miền Nam,HOSE,Thực phẩm và đồ uống,1,2026,0.580952380952381
+TXM,2025,0.12717868,,Dự báo,Thạch cao Xi măng,HNX,Xây dựng và Vật liệu,0,2026,0.5793650793650794
+ARM,2025,0.1250629,,Dự báo,XNK Hàng không,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.5777777777777777
+PPT,2025,0.12494245,,Dự báo,Petro Times,HNX,"Điện, nước & xăng dầu khí đốt",1,2026,0.5761904761904761
+CMX,2025,0.123891465,,Dự báo,CAMIMEX Group,HOSE,Thực phẩm và đồ uống,1,2026,0.5746031746031746
+PHC,2025,0.1223375,,Dự báo,Xây dựng Phục Hưng Holdings,HOSE,Xây dựng và Vật liệu,1,2026,0.573015873015873
+POW,2025,0.1206341,,Dự báo,Điện lực Dầu khí Việt Nam,HOSE,"Điện, nước & xăng dầu khí đốt",1,2026,0.5714285714285714
+TVD,2025,0.11990844,,Dự báo,Than Vàng Danh,HNX,Tài nguyên Cơ bản,1,2026,0.5698412698412698
+CMC,2025,0.11935705,,Dự báo,Đầu tư CMC,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.5682539682539682
+S99,2025,0.1192365,,Dự báo,Sông Đà 9.09 (SCI),HNX,Xây dựng và Vật liệu,1,2026,0.5666666666666667
+THS,2025,0.117687896,,Dự báo,Thanh Hoa Sông Đà,HNX,Bán lẻ,1,2026,0.5650793650793651
+CST,2025,0.11708984,,Dự báo,Than Cao Sơn - TKV,HNX,Tài nguyên Cơ bản,1,2026,0.5634920634920635
+RYG,2025,0.117038235,,Dự báo,Sản xuất và Đầu tư Hoàng Gia,HOSE,Xây dựng và Vật liệu,1,2026,0.5619047619047619
+DAT,2025,0.11696583,,Dự báo,ĐT Du lịch và PT Thủy sản,HOSE,Thực phẩm và đồ uống,1,2026,0.5603174603174603
+PLP,2025,0.11672643,,Dự báo,SX và CN Nhựa Pha Lê,HOSE,Hóa chất,1,2026,0.5587301587301587
+EVG,2025,0.11635311,,Dự báo,Tập đoàn Everland,HOSE,Xây dựng và Vật liệu,1,2026,0.5571428571428572
+DHT,2025,0.11476398,,Dự báo,Dược phẩm Hà Tây,HNX,Bán lẻ,1,2026,0.5555555555555556
+SBT,2025,0.11437804,,Dự báo,Mía đường Thành Thành Công - Biên Hòa,HOSE,Thực phẩm và đồ uống,1,2026,0.553968253968254
+VPI,2025,0.1134921,,Dự báo,Đầu tư Văn Phú - Invest,HOSE,Bất động sản,1,2026,0.5523809523809524
+GIC,2025,0.113490306,,Dự báo,ĐT Dịch vụ và PT Xanh,HNX,Hàng & Dịch vụ Công nghiệp,2,2026,0.5507936507936508
+SDU,2025,0.11329012,,Dự báo,Đô thị Sông Đà,HNX,Xây dựng và Vật liệu,1,2026,0.5492063492063493
+HUT,2025,0.11320778,,Dự báo,Tasco,HNX,Ô tô và phụ tùng,1,2026,0.5476190476190477
+TDG,2025,0.11115416,,Dự báo,Đầu tư TDG Global,HOSE,"Điện, nước & xăng dầu khí đốt",1,2026,0.546031746031746
+BTS,2025,0.11060061,,Dự báo,Xi măng Bút Sơn,HNX,Xây dựng và Vật liệu,1,2026,0.5444444444444444
+TET,2025,0.11026218,,Dự báo,May mặc Miền Bắc,HNX,Hàng cá nhân & Gia dụng,2,2026,0.5428571428571428
+VDP,2025,0.10950802,,Dự báo,Dược phẩm VIDIPHA,HOSE,Y tế,0,2026,0.5412698412698412
+VNS,2025,0.109113984,,Dự báo,Ánh Dương Việt Nam,HOSE,Du lịch và Giải trí,1,2026,0.5396825396825397
+AMC,2025,0.10752862,,Dự báo,Khoáng sản Á Châu,HNX,Tài nguyên Cơ bản,1,2026,0.5380952380952381
+HMR,2025,0.10751728,,Dự báo,Đá Hoàng Mai,HNX,Xây dựng và Vật liệu,0,2026,0.5365079365079365
+MSN,2025,0.106355146,,Dự báo,Tập đoàn Masan,HOSE,Thực phẩm và đồ uống,1,2026,0.5349206349206349
+SDC,2025,0.106118895,,Dự báo,Tư vấn Sông Đà,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.5333333333333333
+HAG,2025,0.1042988,,Dự báo,Hoàng Anh Gia Lai,HOSE,Thực phẩm và đồ uống,1,2026,0.5317460317460317
+HHV,2025,0.102599606,,Dự báo,Đầu tư Hạ tầng Giao thông Đèo Cả,HOSE,Xây dựng và Vật liệu,1,2026,0.5301587301587302
+GDT,2025,0.101834424,,Dự báo,Gỗ Đức Thành,HOSE,Hàng cá nhân & Gia dụng,0,2026,0.5285714285714286
+DNP,2025,0.10107899,,Dự báo,Nhựa Đồng Nai,HNX,Xây dựng và Vật liệu,1,2026,0.526984126984127
+VMD,2025,0.101076946,,Dự báo,Y Dược phẩm Vimedimex,HOSE,Y tế,1,2026,0.5253968253968254
+CTI,2025,0.10012372,,Dự báo,Cường Thuận IDICO,HOSE,Xây dựng và Vật liệu,1,2026,0.5238095238095238
+IPA,2025,0.09978093,,Dự báo,Tập đoàn Đầu tư I.P.A,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.5222222222222223
+QNP,2025,0.0952502,,Dự báo,Cảng Quy Nhơn,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.5206349206349207
+NBC,2025,0.09504075,,Dự báo,Than Núi Béo,HNX,Tài nguyên Cơ bản,1,2026,0.5190476190476191
+KBC,2025,0.09502892,,Dự báo,TCT Đô thị Kinh Bắc,HOSE,Bất động sản,1,2026,0.5174603174603175
+VTH,2025,0.094500124,,Dự báo,Dây cáp điện Việt Thái,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.5158730158730159
+SVC,2025,0.09395186,,Dự báo,SAVICO,HOSE,Ô tô và phụ tùng,1,2026,0.5142857142857142
+PLX,2025,0.09384005,,Dự báo,Petrolimex,HOSE,Dầu khí,1,2026,0.5126984126984127
+QCG,2025,0.09383543,,Dự báo,Quốc Cường Gia Lai,HOSE,Bất động sản,1,2026,0.5111111111111111
+VMS,2025,0.09338056,,Dự báo,Phát triển Hàng Hải,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.5095238095238095
+ABR,2025,0.09315562,,Dự báo,Đầu tư Nhãn Hiệu Việt,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.5079365079365079
+BCC,2025,0.093046054,,Dự báo,Xi măng Bỉm Sơn,HNX,Xây dựng và Vật liệu,1,2026,0.5063492063492063
+DC4,2025,0.09249381,,Dự báo,Xây dựng DIC Holdings,HOSE,Xây dựng và Vật liệu,1,2026,0.5047619047619047
+HAD,2025,0.0913121,,Dự báo,Bia Hà Nội - Hải Dương,HNX,Thực phẩm và đồ uống,0,2026,0.5031746031746032
+HII,2025,0.09095876,,Dự báo,An Tiến Industries,HOSE,Hóa chất,1,2026,0.5015873015873016
+HTC,2025,0.08840933,,Dự báo,Thương mại Hóc Môn,HNX,"Điện, nước & xăng dầu khí đốt",1,2026,0.5
+HAR,2025,0.087630756,,Dự báo,BĐS An Dương Thảo Điền,HOSE,Bất động sản,2,2026,0.4984126984126984
+L10,2025,0.086712636,,Dự báo,LILAMA 10,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.49682539682539684
+NVT,2025,0.08663397,,Dự báo,Ninh Vân Bay,HOSE,Bất động sản,1,2026,0.49523809523809526
+TV4,2025,0.08655915,,Dự báo,Tư vấn XD Điện 4,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.4936507936507937
+HDG,2025,0.086490795,,Dự báo,Tập đoàn Hà Đô,HOSE,Bất động sản,1,2026,0.49206349206349204
+WCS,2025,0.08617342,,Dự báo,Bến xe Miền Tây,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.49047619047619045
+BCM,2025,0.086068735,,Dự báo,Becamex IDC,HOSE,Bất động sản,1,2026,0.4888888888888889
+FCM,2025,0.085964166,,Dự báo,Khoáng sản FECON,HOSE,Xây dựng và Vật liệu,0,2026,0.4873015873015873
+DXV,2025,0.0858097,,Dự báo,Vật liệu Xây dựng Đà Nẵng,HOSE,Xây dựng và Vật liệu,0,2026,0.4857142857142857
+PGV,2025,0.08568836,,Dự báo,Tổng Công ty Phát điện 3,HOSE,"Điện, nước & xăng dầu khí đốt",1,2026,0.48412698412698413
+OCH,2025,0.08562871,,Dự báo,Khách sạn và Dịch vụ OCH,HNX,Thực phẩm và đồ uống,1,2026,0.48253968253968255
+KDC,2025,0.08536102,,Dự báo,Tập đoàn KIDO,HOSE,Thực phẩm và đồ uống,1,2026,0.48095238095238096
+PLC,2025,0.0850953,,Dự báo,Hóa dầu Petrolimex,HNX,Hóa chất,1,2026,0.4793650793650794
+DPM,2025,0.083616406,,Dự báo,Tổng Công ty Phân bón và Hóa chất Dầu khí,HOSE,Hóa chất,1,2026,0.4777777777777778
+MKV,2025,0.08358321,,Dự báo,Dược Thú Y Cai Lậy,HNX,Y tế,0,2026,0.47619047619047616
+DIG,2025,0.08320982,,Dự báo,DIC Corp,HOSE,Bất động sản,1,2026,0.4746031746031746
+PTS,2025,0.08086418,,Dự báo,Vận tải Petrolimex HP,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.473015873015873
+DC2,2025,0.08059611,,Dự báo,DIC Số 2,HNX,Xây dựng và Vật liệu,1,2026,0.4714285714285714
+CPC,2025,0.08035414,,Dự báo,Thuốc sát trùng Cần Thơ,HNX,Hóa chất,1,2026,0.46984126984126984
+KKC,2025,0.07833328,,Dự báo,Tập đoàn Thành Thái,HNX,Tài nguyên Cơ bản,1,2026,0.46825396825396826
+KHP,2025,0.07800956,,Dự báo,Điện lực Khánh Hòa,HOSE,"Điện, nước & xăng dầu khí đốt",1,2026,0.4666666666666667
+DGW,2025,0.07766138,,Dự báo,Thế Giới Số,HOSE,Bán lẻ,1,2026,0.4650793650793651
+PC1,2025,0.077229716,,Dự báo,Tập đoàn PC1,HOSE,Xây dựng và Vật liệu,1,2026,0.4634920634920635
+DBT,2025,0.0772195,,Dự báo,Dược phẩm Bến Tre,HOSE,Y tế,1,2026,0.46190476190476193
+CMV,2025,0.07691922,,Dự báo,Thương nghiệp Cà Mau,HOSE,Bán lẻ,1,2026,0.4603174603174603
+SIP,2025,0.07630656,,Dự báo,Đầu tư Sài Gòn VRG,HOSE,Bất động sản,1,2026,0.4587301587301587
+GEG,2025,0.076186374,,Dự báo,Điện Gia Lai,HOSE,"Điện, nước & xăng dầu khí đốt",1,2026,0.45714285714285713
+KDH,2025,0.07575747,,Dự báo,Nhà Khang Điền,HOSE,Bất động sản,1,2026,0.45555555555555555
+VNL,2025,0.07574414,,Dự báo,Vinalink Logistics,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.45396825396825397
+TA9,2025,0.07545963,,Dự báo,Xây lắp Thành An 96,HNX,Xây dựng và Vật liệu,1,2026,0.4523809523809524
+ASG,2025,0.07514386,,Dự báo,Tập đoàn ASG,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.4507936507936508
+EVE,2025,0.074950285,,Dự báo,Everpia,HOSE,Hàng cá nhân & Gia dụng,1,2026,0.4492063492063492
+CNG,2025,0.07464811,,Dự báo,CNG Việt Nam,HOSE,"Điện, nước & xăng dầu khí đốt",1,2026,0.44761904761904764
+LAF,2025,0.07430822,,Dự báo,Chế biến Hàng XK Long An,HOSE,Thực phẩm và đồ uống,1,2026,0.44603174603174606
+THB,2025,0.07425065,,Dự báo,Bia Hà Nội - Thanh Hóa,HNX,Thực phẩm và đồ uống,1,2026,0.4444444444444444
+SCG,2025,0.07422113,,Dự báo,Xây dựng SCG,HNX,Xây dựng và Vật liệu,1,2026,0.44285714285714284
+VIP,2025,0.0741456,,Dự báo,Vận tải Xăng dầu VIPCO,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.44126984126984126
+TOT,2025,0.07392929,,Dự báo,Vận tải Transimex,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.4396825396825397
+CIG,2025,0.07347859,,Dự báo,Xây dựng COMA 18,HOSE,Xây dựng và Vật liệu,1,2026,0.4380952380952381
+VPS,2025,0.0729743,,Dự báo,Thuốc sát trùng Việt Nam,HOSE,Hóa chất,1,2026,0.4365079365079365
+PIA,2025,0.07290719,,Dự báo,Tin học Viễn thông Petrolimex,HNX,Viễn thông,0,2026,0.43492063492063493
+CSM,2025,0.07180113,,Dự báo,Cao su Miền Nam,HOSE,Ô tô và phụ tùng,1,2026,0.43333333333333335
+TV3,2025,0.07157399,,Dự báo,Tư vấn XD điện 3,HNX,Xây dựng và Vật liệu,1,2026,0.43174603174603177
+MED,2025,0.071559936,,Dự báo,Dược Mediplantex,HNX,Y tế,1,2026,0.4301587301587302
+BWE,2025,0.07136326,,Dự báo,Nước - Môi trường Bình Dương,HOSE,"Điện, nước & xăng dầu khí đốt",1,2026,0.42857142857142855
+CVT,2025,0.07125644,,Dự báo,CMC JSC,HOSE,Xây dựng và Vật liệu,1,2026,0.42698412698412697
+ACG,2025,0.07123288,,Dự báo,Gỗ An Cường,HOSE,Tài nguyên Cơ bản,1,2026,0.4253968253968254
+TMC,2025,0.07120708,,Dự báo,XNK Thủ Đức,HNX,"Điện, nước & xăng dầu khí đốt",1,2026,0.4238095238095238
+KSB,2025,0.071042225,,Dự báo,Khoáng sản Bình Dương,HOSE,Tài nguyên Cơ bản,1,2026,0.4222222222222222
+SMN,2025,0.070660196,,Dự báo,Sách và thiết bị GD miền Nam,HNX,Truyền thông,1,2026,0.42063492063492064
+SD5,2025,0.06950206,,Dự báo,Sông Đà 5,HNX,Xây dựng và Vật liệu,1,2026,0.41904761904761906
+BFC,2025,0.06920689,,Dự báo,Phân bón Bình Điền,HOSE,Hóa chất,1,2026,0.4174603174603175
+SHI,2025,0.06917353,,Dự báo,Quốc tế Sơn Hà,HOSE,Tài nguyên Cơ bản,1,2026,0.4158730158730159
+SJ1,2025,0.068880446,,Dự báo,Nông nghiệp Hùng Hậu,HNX,Thực phẩm và đồ uống,1,2026,0.4142857142857143
+HDC,2025,0.06734272,,Dự báo,Phát triển Nhà BR-VT,HOSE,Bất động sản,0,2026,0.4126984126984127
+TMB,2025,0.06725298,,Dự báo,Than Miền Bắc - Vinacomin,HNX,Tài nguyên Cơ bản,1,2026,0.4111111111111111
+TCO,2025,0.06703514,,Dự báo,TCO Holdings,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.4095238095238095
+HTI,2025,0.06692893,,Dự báo,PT Hạ tầng IDICO,HOSE,Xây dựng và Vật liệu,1,2026,0.40793650793650793
+CLH,2025,0.066197015,,Dự báo,Xi măng La Hiên,HNX,Xây dựng và Vật liệu,0,2026,0.40634920634920635
+GSP,2025,0.06600055,,Dự báo,Vận tải Sản phẩm Khí Quốc tế,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.40476190476190477
+PTC,2025,0.06545567,,Dự báo,Đầu tư ICAPITAL,HOSE,Xây dựng và Vật liệu,2,2026,0.4031746031746032
+GEE,2025,0.06512533,,Dự báo,Thiết bị điện GELEX,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.4015873015873016
+EBS,2025,0.06474884,,Dự báo,Sách Giáo dục Hà Nội,HNX,Truyền thông,0,2026,0.4
+PGC,2025,0.06404007,,Dự báo,Gas Petrolimex,HOSE,"Điện, nước & xăng dầu khí đốt",1,2026,0.3984126984126984
+LGC,2025,0.06346027,,Dự báo,Đầu tư Cầu đường CII,HOSE,Xây dựng và Vật liệu,1,2026,0.3968253968253968
+SDN,2025,0.06332128,,Dự báo,Sơn Đồng Nai,HNX,Xây dựng và Vật liệu,0,2026,0.3952380952380952
+POT,2025,0.06276765,,Dự báo,Thiết bị Bưu điện Postef,HNX,Công nghệ Thông tin,1,2026,0.39365079365079364
+ADG,2025,0.062747695,,Dự báo,Clever Group,HOSE,Truyền thông,1,2026,0.39206349206349206
+AAA,2025,0.06271618,,Dự báo,An Phát Bioplastics,HOSE,Hóa chất,1,2026,0.3904761904761905
+NAV,2025,0.062167574,,Dự báo,Tấm lợp và gỗ Nam Việt,HOSE,Xây dựng và Vật liệu,2,2026,0.3888888888888889
+BTP,2025,0.061973903,,Dự báo,Nhiệt điện Bà Rịa,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.3873015873015873
+TLD,2025,0.060993694,,Dự báo,ĐT XD và PT Đô thị Thăng Long,HOSE,Bất động sản,0,2026,0.38571428571428573
+TMT,2025,0.060224626,,Dự báo,Ô tô TMT,HOSE,Ô tô và phụ tùng,1,2026,0.38412698412698415
+PNJ,2025,0.059736237,,Dự báo,Vàng Phú Nhuận,HOSE,Hàng cá nhân & Gia dụng,0,2026,0.3825396825396825
+BED,2025,0.05973258,,Dự báo,Sách Đà Nẵng,HNX,Truyền thông,0,2026,0.38095238095238093
+MCP,2025,0.059728794,,Dự báo,In và Bao bì Mỹ Châu,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.37936507936507935
+CCI,2025,0.058645703,,Dự báo,CIDICO,HOSE,"Điện, nước & xăng dầu khí đốt",2,2026,0.37777777777777777
+HPG,2025,0.05858467,,Dự báo,Hòa Phát,HOSE,Tài nguyên Cơ bản,1,2026,0.3761904761904762
+DRL,2025,0.058059305,,Dự báo,Thủy điện - Điện lực 3,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.3746031746031746
+VC6,2025,0.05786962,,Dự báo,Visicons,HNX,Xây dựng và Vật liệu,1,2026,0.373015873015873
+LAS,2025,0.057764463,,Dự báo,Hóa chất Lâm Thao,HNX,Hóa chất,1,2026,0.37142857142857144
+PCT,2025,0.057097398,,Dự báo,Vận tải Biển Global Pacific,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.36984126984126986
+PJC,2025,0.056698773,,Dự báo,TM và Vận tải Petrolimex HN,HNX,"Điện, nước & xăng dầu khí đốt",0,2026,0.3682539682539683
+QTC,2025,0.056578927,,Dự báo,GTVT Quảng Nam,HNX,Xây dựng và Vật liệu,0,2026,0.36666666666666664
+C47,2025,0.05647554,,Dự báo,Xây dựng 47,HOSE,Xây dựng và Vật liệu,1,2026,0.36507936507936506
+DBC,2025,0.056396525,,Dự báo,Tập đoàn DABACO,HOSE,Thực phẩm và đồ uống,1,2026,0.3634920634920635
+PVT,2025,0.056058925,,Dự báo,Vận tải Dầu khí PVTrans,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.3619047619047619
+FDC,2025,0.055541135,,Dự báo,FIDECO,HOSE,Bất động sản,0,2026,0.3603174603174603
+VHL,2025,0.05413076,,Dự báo,Viglacera Hạ Long,HNX,Xây dựng và Vật liệu,1,2026,0.35873015873015873
+PSE,2025,0.05322109,,Dự báo,Phân bón và hóa chất dầu khí Đông Nam Bộ,HNX,Hóa chất,0,2026,0.35714285714285715
+CKV,2025,0.052673046,,Dự báo,CokyVina,HNX,Công nghệ Thông tin,1,2026,0.35555555555555557
+TPP,2025,0.052476943,,Dự báo,Nhựa Tân Phú VN,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.353968253968254
+SAV,2025,0.0522787,,Dự báo,Savimex,HOSE,Tài nguyên Cơ bản,1,2026,0.3523809523809524
+PJT,2025,0.05175891,,Dự báo,Vận tải thủy PETROLIMEX,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.35079365079365077
+PSW,2025,0.051559962,,Dự báo,Phân bón hóa chất dầu khí Tây Nam Bộ,HNX,Hóa chất,0,2026,0.3492063492063492
+FRT,2025,0.051236942,,Dự báo,Bán lẻ FPT,HOSE,Bán lẻ,1,2026,0.3476190476190476
+APH,2025,0.051102098,,Dự báo,Tập đoàn An Phát Holdings,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.346031746031746
+TMX,2025,0.05073862,,Dự báo,Thương mại Xi măng,HNX,Xây dựng và Vật liệu,0,2026,0.34444444444444444
+PVD,2025,0.050175454,,Dự báo,Khoan Dầu khí PVDrilling,HOSE,Dầu khí,1,2026,0.34285714285714286
+TTT,2025,0.049939957,,Dự báo,Du lịch - Thương Mại Tây Ninh,HNX,Du lịch và Giải trí,2,2026,0.3412698412698413
+TNC,2025,0.048982687,,Dự báo,Cao su Thống Nhất,HOSE,Hóa chất,0,2026,0.3396825396825397
+MHC,2025,0.04888993,,Dự báo,CTCP MHC,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.3380952380952381
+TTL,2025,0.0486269,,Dự báo,TCT Thăng Long,HNX,Xây dựng và Vật liệu,1,2026,0.33650793650793653
+COM,2025,0.048438147,,Dự báo,Vật tư Xăng dầu,HOSE,Bán lẻ,0,2026,0.3349206349206349
+LDG,2025,0.048205193,,Dự báo,Đầu tư LDG,HOSE,Bất động sản,1,2026,0.3333333333333333
+TN1,2025,0.04803147,,Dự báo,Rox Key Holdings,HOSE,Bất động sản,0,2026,0.33174603174603173
+CHS,2025,0.047839522,,Dự báo,Chiếu sáng TPHCM,HNX,"Điện, nước & xăng dầu khí đốt",0,2026,0.33015873015873015
+DCM,2025,0.047598746,,Dự báo,Đạm Cà Mau,HOSE,Hóa chất,1,2026,0.32857142857142857
+DHA,2025,0.047509138,,Dự báo,Hóa An,HOSE,Xây dựng và Vật liệu,0,2026,0.326984126984127
+NDN,2025,0.04743535,,Dự báo,PT Nhà Đà Nẵng,HNX,Bất động sản,2,2026,0.3253968253968254
+HHP,2025,0.04710976,,Dự báo,HHP Global,HOSE,Tài nguyên Cơ bản,1,2026,0.3238095238095238
+IJC,2025,0.046447586,,Dự báo,Becamex IJC,HOSE,Bất động sản,0,2026,0.32222222222222224
+PPC,2025,0.046272982,,Dự báo,Nhiệt điện Phả Lại,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.32063492063492066
+CLC,2025,0.045804754,,Dự báo,Thuốc lá Cát Lợi,HOSE,Hàng cá nhân & Gia dụng,1,2026,0.319047619047619
+HLC,2025,0.045414887,,Dự báo,Than Hà Lầm,HNX,Tài nguyên Cơ bản,1,2026,0.31746031746031744
+TFC,2025,0.044400215,,Dự báo,CTCP Trang,HNX,Thực phẩm và đồ uống,0,2026,0.31587301587301586
+CTB,2025,0.0428816,,Dự báo,Bơm Hải Dương,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.3142857142857143
+RAL,2025,0.042841077,,Dự báo,Bóng đèn Phích nước Rạng Đông,HOSE,Hàng cá nhân & Gia dụng,1,2026,0.3126984126984127
+DTK,2025,0.042813264,,Dự báo,Vinacomin Power,HNX,"Điện, nước & xăng dầu khí đốt",1,2026,0.3111111111111111
+TNG,2025,0.042784117,,Dự báo,Đầu tư và Thương mại TNG,HNX,Hàng cá nhân & Gia dụng,1,2026,0.30952380952380953
+VTP,2025,0.042490523,,Dự báo,Bưu chính Viettel,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.30793650793650795
+TCT,2025,0.04199765,,Dự báo,Cáp treo Tây Ninh,HOSE,Du lịch và Giải trí,2,2026,0.30634920634920637
+HTL,2025,0.041732766,,Dự báo,Ô tô Trường Long,HOSE,Ô tô và phụ tùng,1,2026,0.3047619047619048
+NHT,2025,0.041530274,,Dự báo,Sản xuất và Thương mại Nam Hoa,HOSE,Hàng cá nhân & Gia dụng,0,2026,0.30317460317460315
+VRE,2025,0.041348886,,Dự báo,Vincom Retail,HOSE,Bất động sản,0,2026,0.30158730158730157
+ABT,2025,0.041322857,,Dự báo,Thủy sản Bến Tre,HOSE,Thực phẩm và đồ uống,0,2026,0.3
+SAF,2025,0.041003574,,Dự báo,Thực Phẩm SAFOCO,HNX,Thực phẩm và đồ uống,0,2026,0.2984126984126984
+MCC,2025,0.040809266,,Dự báo,Gạch ngói cao cấp,HNX,Xây dựng và Vật liệu,0,2026,0.2968253968253968
+TMS,2025,0.040452182,,Dự báo,Transimex,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.29523809523809524
+YEG,2025,0.04037737,,Dự báo,Tập đoàn Yeah1,HOSE,Truyền thông,1,2026,0.29365079365079366
+SFN,2025,0.03989173,,Dự báo,Dệt lưới Sài Gòn,HNX,Hàng & Dịch vụ Công nghiệp,2,2026,0.2920634920634921
+VJC,2025,0.03925928,,Dự báo,Vietjet Air,HOSE,Du lịch và Giải trí,1,2026,0.2904761904761905
+KHS,2025,0.03923421,,Dự báo,Thủy sản Kiên Hùng,HNX,Thực phẩm và đồ uống,0,2026,0.28888888888888886
+PMS,2025,0.039173033,,Dự báo,Cơ khí xăng dầu,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.2873015873015873
+X20,2025,0.039119262,,Dự báo,May mặc X20,HNX,Hàng cá nhân & Gia dụng,1,2026,0.2857142857142857
+TCH,2025,0.039029624,,Dự báo,ĐT DV Tài chính Hoàng Huy,HOSE,Bất động sản,0,2026,0.2841269841269841
+DXP,2025,0.03889542,,Dự báo,Cảng Đoạn Xá,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.28253968253968254
+SFI,2025,0.038777776,,Dự báo,Vận tải SAFI,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.28095238095238095
+KST,2025,0.03854621,,Dự báo,KASATI,HNX,Công nghệ Thông tin,1,2026,0.27936507936507937
+CAP,2025,0.037453383,,Dự báo,Lâm nông sản Yên Bái,HNX,Tài nguyên Cơ bản,0,2026,0.2777777777777778
+PGS,2025,0.037253022,,Dự báo,Khí Miền Nam,HNX,"Điện, nước & xăng dầu khí đốt",1,2026,0.2761904761904762
+PBP,2025,0.03642167,,Dự báo,Bao bì Dầu khí VN,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.2746031746031746
+TV2,2025,0.036039114,,Dự báo,Tư vấn XD Điện 2,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.273015873015873
+NBW,2025,0.034569193,,Dự báo,Cấp nước Nhà Bè,HNX,"Điện, nước & xăng dầu khí đốt",0,2026,0.2714285714285714
+NHH,2025,0.034358747,,Dự báo,Nhựa Hà Nội,HOSE,Hóa chất,1,2026,0.2698412698412698
+HMH,2025,0.034111798,,Dự báo,Tập đoàn Hải Minh,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.26825396825396824
+PPE,2025,0.034007885,,Dự báo,PVPower Engineering,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.26666666666666666
+SGH,2025,0.033975862,,Dự báo,Khách sạn Sài Gòn,HNX,Du lịch và Giải trí,0,2026,0.2650793650793651
+CMG,2025,0.033399615,,Dự báo,Tập đoàn Công nghệ CMC,HOSE,Công nghệ Thông tin,1,2026,0.2634920634920635
+CTT,2025,0.033238605,,Dự báo,Chế tạo máy Vinacomin,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.2619047619047619
+PIC,2025,0.033107944,,Dự báo,Đầu tư Điện lực 3,HNX,"Điện, nước & xăng dầu khí đốt",0,2026,0.26031746031746034
+HUB,2025,0.032710243,,Dự báo,Xây lắp Huế,HOSE,Xây dựng và Vật liệu,0,2026,0.25873015873015875
+NAP,2025,0.03245088,,Dự báo,Cảng Nghệ Tĩnh,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.2571428571428571
+VDL,2025,0.03220185,,Dự báo,Thực phẩm Lâm Đồng,HNX,Thực phẩm và đồ uống,0,2026,0.25555555555555554
+TDP,2025,0.03217212,,Dự báo,Công ty Thuận Đức,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.25396825396825395
+VIF,2025,0.03208605,,Dự báo,Lâm nghiệp Việt Nam,HNX,Tài nguyên Cơ bản,0,2026,0.2523809523809524
+SZL,2025,0.03186838,,Dự báo,Sonadezi Long Thành,HOSE,Bất động sản,1,2026,0.2507936507936508
+PPS,2025,0.030851781,,Dự báo,DVKT Điện lực Dầu khí,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.2492063492063492
+VIT,2025,0.030606976,,Dự báo,Viglacera Tiên Sơn,HNX,Xây dựng và Vật liệu,1,2026,0.24761904761904763
+VBC,2025,0.030082602,,Dự báo,Nhựa - Bao bì Vinh,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.24603174603174602
+SZC,2025,0.029781085,,Dự báo,Sonadezi Châu Đức,HOSE,Bất động sản,1,2026,0.24444444444444444
+VGS,2025,0.029500289,,Dự báo,Ống thép Việt Đức,HNX,Tài nguyên Cơ bản,1,2026,0.24285714285714285
+VCM,2025,0.028069844,,Dự báo,BV Life,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.24126984126984127
+BTT,2025,0.027898563,,Dự báo,TM - DV Bến Thành,HOSE,Bán lẻ,0,2026,0.2396825396825397
+PAN,2025,0.027687877,,Dự báo,Tập đoàn PAN,HOSE,Thực phẩm và đồ uống,1,2026,0.23809523809523808
+NCT,2025,0.027492411,,Dự báo,DV Hàng hóa Nội Bài,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.2365079365079365
+IDV,2025,0.026995132,,Dự báo,PT Hạ tầng Vĩnh Phúc,HNX,Bất động sản,0,2026,0.23492063492063492
+LCG,2025,0.026946098,,Dự báo,LIZEN,HOSE,Xây dựng và Vật liệu,1,2026,0.23333333333333334
+NTH,2025,0.026133453,,Dự báo,Thủy điện Nước Trong,HNX,"Điện, nước & xăng dầu khí đốt",0,2026,0.23174603174603176
+DVP,2025,0.02567395,,Dự báo,ĐT và PT Cảng Đình Vũ,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.23015873015873015
+VCG,2025,0.025274212,,Dự báo,VINACONEX,HOSE,Xây dựng và Vật liệu,1,2026,0.22857142857142856
+ILB,2025,0.024657188,,Dự báo,ICD Tân Cảng Long Bình,HOSE,Hàng & Dịch vụ Công nghiệp,1,2026,0.22698412698412698
+VTB,2025,0.024304356,,Dự báo,Viettronics Tân Bình,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.2253968253968254
+SMC,2025,0.024111139,,Dự báo,Đầu tư Thương mại SMC,HOSE,Tài nguyên Cơ bản,1,2026,0.22380952380952382
+BAX,2025,0.023941163,,Dự báo,Công ty Thống Nhất,HNX,Xây dựng và Vật liệu,0,2026,0.2222222222222222
+BCF,2025,0.023910923,,Dự báo,Thực phẩm Bích Chi,HNX,Thực phẩm và đồ uống,0,2026,0.22063492063492063
+TIP,2025,0.023680005,,Dự báo,PT KCN Tín Nghĩa,HOSE,Bất động sản,2,2026,0.21904761904761905
+SC5,2025,0.023561982,,Dự báo,Xây dựng Số 5,HOSE,Xây dựng và Vật liệu,1,2026,0.21746031746031746
+HVT,2025,0.023540266,,Dự báo,Hóa chất Việt trì,HNX,Hóa chất,0,2026,0.21587301587301588
+D2D,2025,0.023453066,,Dự báo,Phát triển Đô thị số 2,HOSE,Bất động sản,0,2026,0.21428571428571427
+KMT,2025,0.023087543,,Dự báo,Kim khí Miền Trung,HNX,Tài nguyên Cơ bản,1,2026,0.2126984126984127
+GMH,2025,0.022451721,,Dự báo,Minh Hưng Quảng Trị,HOSE,Xây dựng và Vật liệu,2,2026,0.2111111111111111
+NHA,2025,0.022420788,,Dự báo,PT Nhà và Đô thị Nam HN,HOSE,Xây dựng và Vật liệu,0,2026,0.20952380952380953
+V12,2025,0.02186239,,Dự báo,VINACONEX 12,HNX,Xây dựng và Vật liệu,1,2026,0.20793650793650795
+THG,2025,0.021800576,,Dự báo,XD Tiền Giang,HOSE,Xây dựng và Vật liệu,1,2026,0.20634920634920634
+BRC,2025,0.021342654,,Dự báo,Cao su Bến Thành,HOSE,Hóa chất,0,2026,0.20476190476190476
+STP,2025,0.02044605,,Dự báo,CN Thương Mại Sông Đà,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.20317460317460317
+DSN,2025,0.020424165,,Dự báo,Công viên nước Đầm Sen,HOSE,Du lịch và Giải trí,0,2026,0.2015873015873016
+PCH,2025,0.020296618,,Dự báo,Nhựa Picomat,HNX,Hóa chất,2,2026,0.2
+L18,2025,0.019931173,,Dự báo,LICOGI - 18,HNX,Xây dựng và Vật liệu,1,2026,0.1984126984126984
+PVP,2025,0.019569214,,Dự báo,Vận tải Dầu khí Thái Bình Dương,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.19682539682539682
+LBM,2025,0.01955999,,Dự báo,Khoáng sản Lâm Đồng,HOSE,Xây dựng và Vật liệu,0,2026,0.19523809523809524
+ADP,2025,0.01922799,,Dự báo,Sơn Á Đông,HOSE,Xây dựng và Vật liệu,0,2026,0.19365079365079366
+TRC,2025,0.01860988,,Dự báo,Cao su Tây Ninh,HOSE,Hóa chất,0,2026,0.19206349206349208
+KSF,2025,0.01838548,,Dự báo,Tập đoàn Sunshine,HNX,Bất động sản,1,2026,0.19047619047619047
+SGN,2025,0.018090334,,Dự báo,Phục vụ mặt đất Sài Gòn,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.18888888888888888
+DBD,2025,0.017961465,,Dự báo,Dược - TB Y tế Bình Định,HOSE,Y tế,0,2026,0.1873015873015873
+MDG,2025,0.017935082,,Dự báo,Xây dựng Miền Đông,HOSE,Xây dựng và Vật liệu,0,2026,0.18571428571428572
+SLS,2025,0.0177778,,Dự báo,Mía đường Sơn La,HNX,Thực phẩm và đồ uống,2,2026,0.18412698412698414
+SED,2025,0.017595198,,Dự báo,Phát triển GD Phương Nam,HNX,Truyền thông,0,2026,0.18253968253968253
+VSI,2025,0.017562611,,Dự báo,Đầu tư và Xây dựng Cấp thoát nước,HOSE,Bất động sản,1,2026,0.18095238095238095
+VSM,2025,0.017248895,,Dự báo,Container Miền Trung,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.17936507936507937
+VNF,2025,0.017151957,,Dự báo,VINAFREIGHT,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.17777777777777778
+TIX,2025,0.017036468,,Dự báo,TANIMEX,HOSE,Bất động sản,0,2026,0.1761904761904762
+CLW,2025,0.01703103,,Dự báo,Cấp nước Chợ Lớn,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.1746031746031746
+REE,2025,0.0170272,,Dự báo,Cơ Điện Lạnh REE,HOSE,"Điện, nước & xăng dầu khí đốt",1,2026,0.173015873015873
+VTO,2025,0.016596943,,Dự báo,VITACO,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.17142857142857143
+QHD,2025,0.016304443,,Dự báo,Que hàn Việt Đức,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.16984126984126985
+TCM,2025,0.015837912,,Dự báo,Dệt may Thành Công,HOSE,Hàng cá nhân & Gia dụng,1,2026,0.16825396825396827
+DLG,2025,0.015786866,,Dự báo,Đức Long Gia Lai,HOSE,Tài nguyên Cơ bản,1,2026,0.16666666666666666
+TRA,2025,0.015444471,,Dự báo,Traphaco,HOSE,Y tế,0,2026,0.16507936507936508
+GMX,2025,0.015377523,,Dự báo,Gạch ngói Mỹ Xuân,HNX,Xây dựng và Vật liệu,0,2026,0.1634920634920635
+SMB,2025,0.015215448,,Dự báo,Bia Sài Gòn - Miền Trung,HOSE,Thực phẩm và đồ uống,0,2026,0.1619047619047619
+TDM,2025,0.015169461,,Dự báo,Nước Thủ Dầu Một,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.16031746031746033
+VAF,2025,0.014840074,,Dự báo,Phân lân Văn Điển,HOSE,Hóa chất,0,2026,0.15873015873015872
+CCR,2025,0.014761762,,Dự báo,Cảng Cam Ranh,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.15714285714285714
+NT2,2025,0.014748347,,Dự báo,Điện lực Nhơn Trạch 2,HOSE,"Điện, nước & xăng dầu khí đốt",1,2026,0.15555555555555556
+NFC,2025,0.014721025,,Dự báo,Phân lân Ninh Bình,HNX,Hóa chất,0,2026,0.15396825396825398
+VSA,2025,0.014679654,,Dự báo,Đại lý Hàng hải VN,HNX,Hàng & Dịch vụ Công nghiệp,1,2026,0.1523809523809524
+INN,2025,0.0146222785,,Dự báo,Bao bì và In Nông Nghiệp,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.15079365079365079
+S4A,2025,0.0145541085,,Dự báo,Thủy điện Sê San 4A,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.1492063492063492
+PPP,2025,0.014483726,,Dự báo,PP.Pharco,HNX,Y tế,0,2026,0.14761904761904762
+HCC,2025,0.014481943,,Dự báo,Bê tông Hòa Cầm,HNX,Xây dựng và Vật liệu,0,2026,0.14603174603174604
+LHG,2025,0.01446944,,Dự báo,KCN Long Hậu,HOSE,Bất động sản,0,2026,0.14444444444444443
+MWG,2025,0.01419753,,Dự báo,Thế giới di động,HOSE,Bán lẻ,1,2026,0.14285714285714285
+VCF,2025,0.014107888,,Dự báo,VinaCafé Biên Hòa,HOSE,Thực phẩm và đồ uống,0,2026,0.14126984126984127
+VGC,2025,0.013595804,,Dự báo,Tổng Công ty Viglacera,HOSE,Xây dựng và Vật liệu,1,2026,0.13968253968253969
+IDC,2025,0.01355697,,Dự báo,IDICO,HNX,Bất động sản,1,2026,0.1380952380952381
+SJD,2025,0.0134986,,Dự báo,Thủy điện Cần Đơn,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.1365079365079365
+PVS,2025,0.013468029,,Dự báo,DVKT Dầu khí PTSC,HNX,Dầu khí,1,2026,0.1349206349206349
+DNC,2025,0.013292987,,Dự báo,Điện nước Hải Phòng,HNX,"Điện, nước & xăng dầu khí đốt",0,2026,0.13333333333333333
+GLT,2025,0.013203922,,Dự báo,KT Điện Toàn Cầu,HNX,Hàng cá nhân & Gia dụng,0,2026,0.13174603174603175
+VNM,2025,0.013136784,,Dự báo,VINAMILK,HOSE,Thực phẩm và đồ uống,0,2026,0.13015873015873017
+NET,2025,0.013025553,,Dự báo,Bột giặt Net,HNX,Hàng cá nhân & Gia dụng,0,2026,0.12857142857142856
+HAH,2025,0.0129846055,,Dự báo,Vận tải và Xếp dỡ Hải An,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.12698412698412698
+FPT,2025,0.012554948,,Dự báo,FPT Corp,HOSE,Công nghệ Thông tin,1,2026,0.1253968253968254
+PHN,2025,0.01231228,,Dự báo,Pin Hà Nội,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.12380952380952381
+TMP,2025,0.011846638,,Dự báo,Thủy điện Thác Mơ,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.12222222222222222
+TLG,2025,0.0118333325,,Dự báo,Tập đoàn Thiên Long,HOSE,Hàng cá nhân & Gia dụng,0,2026,0.12063492063492064
+MSH,2025,0.011758777,,Dự báo,May Sông Hồng,HOSE,Hàng cá nhân & Gia dụng,0,2026,0.11904761904761904
+DTT,2025,0.011569486,,Dự báo,Kỹ nghệ Đô Thành,HOSE,Hóa chất,0,2026,0.11746031746031746
+DPR,2025,0.011339021,,Dự báo,Cao su Đồng Phú,HOSE,Hóa chất,0,2026,0.11587301587301588
+PDB,2025,0.011175322,,Dự báo,DIN Capital,HNX,Xây dựng và Vật liệu,0,2026,0.11428571428571428
+SGC,2025,0.011173398,,Dự báo,Bánh phồng tôm Sa Giang,HNX,Thực phẩm và đồ uống,0,2026,0.1126984126984127
+HGM,2025,0.011067614,,Dự báo,Khoáng sản Hà Giang,HNX,Tài nguyên Cơ bản,0,2026,0.1111111111111111
+UIC,2025,0.010980939,,Dự báo,Phát triển Nhà và Đô thị IDICO,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.10952380952380952
+PMC,2025,0.010954074,,Dự báo,Pharmedic,HNX,Y tế,0,2026,0.10793650793650794
+DHC,2025,0.010749599,,Dự báo,Đông Hải Bến Tre,HOSE,Tài nguyên Cơ bản,0,2026,0.10634920634920635
+VSH,2025,0.01067312,,Dự báo,Thủy điện Vĩnh Sơn - Sông Hinh,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.10476190476190476
+DHP,2025,0.010648918,,Dự báo,Điện cơ Hải Phòng,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.10317460317460317
+MCH,2025,0.010449903,,Dự báo,Hàng Tiêu Dùng MaSan,HOSE,Thực phẩm và đồ uống,0,2026,0.10158730158730159
+LHC,2025,0.010286019,,Dự báo,XD Thủy lợi Lâm Đồng,HNX,Xây dựng và Vật liệu,0,2026,0.1
+VCS,2025,0.010264038,,Dự báo,VICOSTONE,HNX,Xây dựng và Vật liệu,0,2026,0.09841269841269841
+QST,2025,0.010141574,,Dự báo,Sách Quảng Ninh,HNX,Truyền thông,0,2026,0.09682539682539683
+ANV,2025,0.010113698,,Dự báo,Thủy sản Nam Việt,HOSE,Thực phẩm và đồ uống,0,2026,0.09523809523809523
+PCE,2025,0.010097096,,Dự báo,Phân bón và Hóa chất DK Miền Trung,HNX,Hóa chất,0,2026,0.09365079365079365
+PGD,2025,0.010089597,,Dự báo,PV GAS D,HOSE,"Điện, nước & xăng dầu khí đốt",1,2026,0.09206349206349207
+DMC,2025,0.010069589,,Dự báo,Dược phẩm DOMESCO,HOSE,Y tế,0,2026,0.09047619047619047
+KSV,2025,0.010036172,,Dự báo,Khoáng sản TKV,HNX,Tài nguyên Cơ bản,0,2026,0.08888888888888889
+IMP,2025,0.010018933,,Dự báo,IMEXPHARM,HOSE,Y tế,0,2026,0.0873015873015873
+PMB,2025,0.009881059,,Dự báo,Phân bón và Hóa chất Dầu khí Miền Bắc,HNX,Hóa chất,0,2026,0.08571428571428572
+SBA,2025,0.009797,,Dự báo,Sông Ba JSC,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.08412698412698413
+CLL,2025,0.009661193,,Dự báo,Cảng Cát Lái,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.08253968253968254
+TDW,2025,0.009591086,,Dự báo,Cấp nước Thủ Đức,HOSE,"Điện, nước & xăng dầu khí đốt",1,2026,0.08095238095238096
+SZB,2025,0.009568497,,Dự báo,Sonadezi Long Bình,HNX,Bất động sản,0,2026,0.07936507936507936
+SFC,2025,0.009454953,,Dự báo,Nhiên liệu Sài Gòn,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.07777777777777778
+PTX,2025,0.00945122,,Dự báo,VT Petrolimex Nghệ Tĩnh,HNX,"Điện, nước & xăng dầu khí đốt",1,2026,0.0761904761904762
+CHP,2025,0.009437369,,Dự báo,Thủy điện Miền Trung,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.0746031746031746
+TCL,2025,0.009372451,,Dự báo,Tan Cang Logistics,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.07301587301587302
+DTD,2025,0.009187337,,Dự báo,Đầu tư Phát triển Thành Đạt,HNX,Bất động sản,0,2026,0.07142857142857142
+VNC,2025,0.009149452,,Dự báo,VINACONTROL,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.06984126984126984
+STG,2025,0.009001366,,Dự báo,Kho Vận Miền Nam,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.06825396825396825
+MAS,2025,0.0088751,,Dự báo,Sân bay Đà Nẵng,HNX,Du lịch và Giải trí,1,2026,0.06666666666666667
+SAB,2025,0.008551326,,Dự báo,SABECO,HOSE,Thực phẩm và đồ uống,0,2026,0.06507936507936508
+HHS,2025,0.008534783,,Dự báo,Đầu tư DV Hoàng Huy,HOSE,Ô tô và phụ tùng,0,2026,0.06349206349206349
+NTP,2025,0.00837635,,Dự báo,Nhựa Tiền Phong,HNX,Xây dựng và Vật liệu,0,2026,0.06190476190476191
+LIX,2025,0.008234104,,Dự báo,Bột Giặt Lix,HOSE,Hàng cá nhân & Gia dụng,0,2026,0.06031746031746032
+PTB,2025,0.008141811,,Dự báo,Công ty Cổ phần Phú Tài,HOSE,Tài nguyên Cơ bản,1,2026,0.05873015873015873
+ITD,2025,0.008131594,,Dự báo,Công nghệ Tiên Phong,HOSE,Công nghệ Thông tin,0,2026,0.05714285714285714
+HNA,2025,0.0076386887,,Dự báo,Thủy điện Hủa Na,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.05555555555555555
+DP3,2025,0.00754175,,Dự báo,Dược Phẩm TW3,HNX,Y tế,0,2026,0.05396825396825397
+MVB,2025,0.0074778735,,Dự báo,Mỏ Việt Bắc - TKV,HNX,Tài nguyên Cơ bản,0,2026,0.05238095238095238
+HVN,2025,0.0074644824,,Dự báo,Vietnam Airlines,HOSE,Du lịch và Giải trí,1,2026,0.050793650793650794
+CDN,2025,0.007414063,,Dự báo,Cảng Đà Nẵng,HNX,Hàng & Dịch vụ Công nghiệp,0,2026,0.049206349206349205
+HTG,2025,0.0074054496,,Dự báo,Dệt may Hòa Thọ,HOSE,Hàng cá nhân & Gia dụng,1,2026,0.047619047619047616
+MCM,2025,0.007319743,,Dự báo,Giống bò sữa Mộc Châu,HOSE,Thực phẩm và đồ uống,0,2026,0.046031746031746035
+SHP,2025,0.0072618085,,Dự báo,Thủy điện Miền Nam,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.044444444444444446
+EID,2025,0.0071819904,,Dự báo,Phát triển GD Hà Nội,HNX,Truyền thông,0,2026,0.04285714285714286
+CSV,2025,0.0071485196,,Dự báo,Hóa chất Cơ bản miền Nam,HOSE,Hóa chất,0,2026,0.04126984126984127
+VHC,2025,0.0071049165,,Dự báo,Thủy sản Vĩnh Hoàn,HOSE,Thực phẩm và đồ uống,0,2026,0.03968253968253968
+STC,2025,0.007025301,,Dự báo,Sách và TB Trường học TP HCM,HNX,Truyền thông,0,2026,0.0380952380952381
+GVR,2025,0.0067330203,,Dự báo,Tập đoàn CN Cao su VN,HOSE,Hóa chất,1,2026,0.03650793650793651
+AST,2025,0.0063819014,,Dự báo,Dịch vụ Hàng không Taseco,HOSE,Bán lẻ,0,2026,0.03492063492063492
+PDN,2025,0.0062461146,,Dự báo,Cảng Đồng Nai,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.03333333333333333
+LBE,2025,0.0059510125,,Dự báo,Thương mại và Dịch vụ LVA,HNX,Truyền thông,0,2026,0.031746031746031744
+CTR,2025,0.0059377695,,Dự báo,Công trình Viettel,HOSE,Xây dựng và Vật liệu,1,2026,0.03015873015873016
+GMD,2025,0.005913731,,Dự báo,Gemadept,HOSE,Hàng & Dịch vụ Công nghiệp,0,2026,0.02857142857142857
+VPD,2025,0.005877925,,Dự báo,Phát triển Điện lực Việt Nam,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.026984126984126985
+HT1,2025,0.005772318,,Dự báo,VICEM Hà Tiên,HOSE,Xây dựng và Vật liệu,1,2026,0.025396825396825397
+FMC,2025,0.0056534177,,Dự báo,Thực phẩm Sao Ta,HOSE,Thực phẩm và đồ uống,1,2026,0.023809523809523808
+TBC,2025,0.0055408105,,Dự báo,Thủy điện Thác Bà,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.022222222222222223
+HJS,2025,0.0053055403,,Dự báo,Thủy điện Nậm Mu,HNX,"Điện, nước & xăng dầu khí đốt",0,2026,0.020634920634920634
+SEB,2025,0.0052465503,,Dự báo,Điện miền Trung,HNX,"Điện, nước & xăng dầu khí đốt",0,2026,0.01904761904761905
+DGC,2025,0.004930849,,Dự báo,Hóa chất Đức Giang,HOSE,Hóa chất,0,2026,0.01746031746031746
+GDW,2025,0.004812451,,Dự báo,Cấp nước Gia Định,HNX,"Điện, nước & xăng dầu khí đốt",0,2026,0.015873015873015872
+BTW,2025,0.0047904565,,Dự báo,Cấp nước Bến Thành,HNX,"Điện, nước & xăng dầu khí đốt",0,2026,0.014285714285714285
+GAS,2025,0.004697761,,Dự báo,PV Gas,HOSE,"Điện, nước & xăng dầu khí đốt",0,2026,0.012698412698412698
+NNC,2025,0.004426339,,Dự báo,Đá Núi Nhỏ,HOSE,Xây dựng và Vật liệu,0,2026,0.011111111111111112
+BSR,2025,0.0042280084,,Dự báo,Lọc Hóa dầu Bình Sơn,HOSE,Dầu khí,1,2026,0.009523809523809525
+DHG,2025,0.0041181133,,Dự báo,Dược Hậu Giang,HOSE,Y tế,0,2026,0.007936507936507936
+PHR,2025,0.0037109815,,Dự báo,Cao su Phước Hòa,HOSE,Hóa chất,0,2026,0.006349206349206349
+BHN,2025,0.0029698308,,Dự báo,HABECO,HOSE,Thực phẩm và đồ uống,0,2026,0.004761904761904762
+VFG,2025,0.0026399612,,Dự báo,Khử trùng Việt Nam,HOSE,Hóa chất,0,2026,0.0031746031746031746
+BMP,2025,0.0017596612,,Dự báo,Nhựa Bình Minh,HOSE,Xây dựng và Vật liệu,0,2026,0.0015873015873015873

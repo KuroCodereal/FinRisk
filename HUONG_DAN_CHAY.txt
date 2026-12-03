@@ -1,0 +1,136 @@
+HƯỚNG DẪN CHẠY - MÔ HÌNH CẢNH BÁO SỚM RỦI RO TÀI CHÍNH (FinRisk)
+=====================================================================
+
+1. CÁC FILE TRONG GÓI
+---------------------
+  du_lieu.py         Bước 1: dựng bộ dữ liệu sạch 2020-2025, tính 9 chỉ tiêu, gắn nhãn rủi ro năm sau
+  mo_hinh.py         Bước 2: K-means, so sánh 3 mô hình (quy tắc đơn giản, Logistic, XGBoost), chấm điểm rủi ro
+  app.py             Bước 3: dashboard Streamlit
+  nganh_icb.csv      Bảng ngành ICB cấp 2 theo mã (thư viện không có ngành nên cần file này)
+  requirements.txt   Danh sách thư viện cần cài
+  HUONG_DAN_CHAY.txt File này
+
+  -> Để TẤT CẢ các file trên trong CÙNG MỘT THƯ MỤC.
+
+
+2. CÀI ĐẶT (LÀM 1 LẦN)
+----------------------
+  a) Cài Python 3.11 trở lên tại https://www.python.org/downloads/
+     Lúc cài nhớ tick ô "Add python.exe to PATH". (Mình đã chạy thử với Python 3.14.)
+
+  b) Mở cửa sổ lệnh NGAY TRONG THƯ MỤC chứa code:
+     File Explorer -> mở thư mục -> chuột phải vào chỗ trống -> "Open in Terminal"
+     (hoặc gõ  cmd  vào thanh địa chỉ của File Explorer rồi Enter).
+
+  c) Cài thư viện:
+         pip install -r requirements.txt
+
+     Nếu muốn tách riêng môi trường (không bắt buộc), chạy trước bước c):
+         python -m venv .venv
+         .venv\Scripts\activate
+     Mỗi lần mở cửa sổ lệnh mới thì chạy lại dòng  .venv\Scripts\activate
+
+
+3. CHẠY (THEO ĐÚNG THỨ TỰ, TRONG THƯ MỤC CHỨA CODE)
+---------------------------------------------------
+  Bước 1:   python du_lieu.py
+            Lần đầu cần Internet để tải BCTC hợp nhất từ thư viện vnfinancialdata
+            (có thể mất vài phút, những lần sau dùng bản đã tải nên nhanh hơn).
+            Màn hình in ra từng bước làm sạch và tỷ lệ rủi ro theo năm.
+
+  Bước 2:   python mo_hinh.py
+            Khoảng 20-30 giây. In ra K được chọn, đặc điểm từng cụm và bảng so sánh mô hình.
+
+  Bước 3:   streamlit run app.py
+            Trình duyệt tự mở http://localhost:8501 (nếu không tự mở thì dán địa chỉ này vào trình duyệt).
+            Lần đầu Streamlit có thể hỏi email -> cứ bấm Enter để bỏ qua.
+            Muốn tắt dashboard: bấm Ctrl + C trong cửa sổ lệnh.
+
+  Lưu ý: nếu chạy lại Bước 1-2 khi dashboard đang mở, hãy tắt dashboard (Ctrl + C)
+  rồi chạy lại  streamlit run app.py  để nó đọc kết quả mới.
+
+
+4. DÙNG FILE EXCEL CỦA BẠN (TÙY CHỌN)
+-------------------------------------
+  - Đặt file vào cùng thư mục, đặt tên đúng dạng:  2020-Vietnam.xlsx, 2021-Vietnam.xlsx, ..., 2025-Vietnam.xlsx
+  - Năm nào có file Excel thì code đọc Excel; năm nào không có thì tự lấy từ thư viện vnfinancialdata.
+  - File Excel cần các cột (dòng đầu của tiêu đề cột phải khớp, phần "Hợp nhất / Năm / Đơn vị"
+    ở các dòng sau trong cùng ô không sao; code tự nhận đơn vị đồng hay triệu):
+        Mã | Tên công ty | Sàn | Ngành ICB - cấp 1 | Ngành ICB - cấp 2
+        CĐKT. TÀI SẢN NGẮN HẠN
+        CĐKT. Tiền và tương đương tiền
+        CĐKT. TỔNG CỘNG TÀI SẢN
+        CĐKT. NỢ PHẢI TRẢ
+        CĐKT. Nợ ngắn hạn
+        CĐKT. VỐN CHỦ SỞ HỮU
+        KQKD. Doanh thu thuần
+        KQKD. Trong đó: Chi phí lãi vay
+        KQKD. Lợi nhuận thuần từ hoạt động kinh doanh
+        KQKD. Lợi nhuận sau thuế thu nhập doanh nghiệp
+        LCTT. Lưu chuyển tiền tệ ròng từ các hoạt động sản xuất kinh doanh (TT)
+    Nếu tên cột của bạn khác, sửa lại trong EXCEL_COLS ở đầu du_lieu.py.
+  - Thư viện chỉ có sàn HOSE/HNX. Vì vậy khi có năm lấy từ thư viện, code giữ HOSE/HNX cho MỌI năm
+    để mẫu đồng nhất. Nếu đủ cả 6 file Excel và muốn giữ cả UPCoM: sửa  SAMPLE = "all"  trong du_lieu.py.
+  - Sau khi thêm/bớt file Excel: chạy lại Bước 1 và Bước 2.
+
+
+5. CHỈNH CẤU HÌNH (PHẦN "CẤU HÌNH" Ở ĐẦU MỖI FILE)
+--------------------------------------------------
+  du_lieu.py
+    YEARS           các năm lấy dữ liệu (mặc định 2020-2025)
+    RISK_MIN_FLAGS  số dấu hiệu tối thiểu để gắn nhãn rủi ro (mặc định 2 trong 3:
+                    vốn chủ sở hữu âm, lỗ sau thuế, dòng tiền kinh doanh âm)
+    EXCLUDE_ICB2    các ngành bị loại (ngân hàng, dịch vụ tài chính, bảo hiểm)
+    SAMPLE          "auto" / "all" / "hose_hnx" (xem mục 4)
+    MANUAL_ICB2     gán ngành tay cho mã không có ngành ở nguồn nào
+  mo_hinh.py
+    FINAL_K         điền số (vd 4) để ép số cụm sau khi xem outputs/kmeans.png; để None là tự chọn
+    MIN_K, SIL_TOL  luật tự chọn K: K nhỏ nhất >= MIN_K có Silhouette cách mức cao nhất <= SIL_TOL
+    TOP_SHARE       nhóm điểm cao nhất dùng để tính Recall/Precision (mặc định 20%)
+    N_BOOT          số lần bootstrap cho khoảng tin cậy hệ số Logistic
+    SEED            hạt ngẫu nhiên (giữ nguyên để kết quả lặp lại được)
+
+
+6. KẾT QUẢ (THƯ MỤC outputs/, MỞ ĐƯỢC BẰNG EXCEL)
+-------------------------------------------------
+  panel.csv              bộ dữ liệu sạch: 9 chỉ tiêu + nhãn Risk (năm sau)
+  bao_cao_lam_sach.csv   số dòng còn lại / bị loại ở từng bước làm sạch
+  kiem_tra_song_sot.csv  kiểm tra thiên lệch sống sót
+  panel_cum.csv          panel + cụm K-means của từng doanh nghiệp-năm
+  kmeans.png             biểu đồ Elbow, Silhouette và các cụm (chiếu PCA 2 chiều)
+  kmeans_chon_k.csv      inertia + Silhouette theo từng K
+  dac_diem_cum.csv       tên cụm, trung vị 9 chỉ tiêu, số quan sát, tỷ lệ rủi ro năm sau của từng cụm
+  so_sanh_mo_hinh.csv    ROC-AUC, PR-AUC, Recall/Precision top 20% của 3 mô hình theo từng năm kiểm tra
+  he_so_logistic.csv     hệ số Logistic chuẩn hóa + khoảng tin cậy bootstrap
+  do_quan_trong.csv      độ quan trọng hoán vị của các biến
+  do_nhay_nhan.csv       kết quả khi đổi ngưỡng nhãn 1/3, 2/3, 3/3
+  diem_rui_ro.csv        điểm rủi ro của mọi doanh nghiệp-năm
+  diem_rui_ro_2026.csv   xếp hạng rủi ro cho năm 2026 (dựa trên số liệu 2025)
+  meta_du_lieu.json, meta.json   thông tin cho dashboard
+
+
+7. LỖI THƯỜNG GẶP
+-----------------
+  "python is not recognized" / "pip is not recognized"
+      -> Python chưa vào PATH. Cài lại Python và tick "Add python.exe to PATH",
+         hoặc thay  python  bằng  py  và  pip  bằng  py -m pip
+  "streamlit is not recognized"
+      -> chạy:  python -m streamlit run app.py
+  Dashboard báo "Chưa có kết quả"
+      -> chưa chạy Bước 1-2, hoặc đang chạy lệnh ở thư mục khác thư mục chứa code.
+  Lỗi mạng / Hugging Face khi chạy du_lieu.py
+      -> kiểm tra Internet rồi chạy lại.
+  KeyError tên cột khi đọc Excel
+      -> tên cột trong file Excel khác mẫu ở mục 4, sửa EXCEL_COLS trong du_lieu.py.
+  PermissionError khi lưu file
+      -> đang mở file CSV trong thư mục outputs bằng Excel; đóng file rồi chạy lại.
+  Không cài được xgboost
+      -> mo_hinh.py tự dùng HistGradientBoosting của scikit-learn thay thế (kết quả sẽ hơi khác).
+
+
+8. LƯU Ý VỀ DỮ LIỆU
+-------------------
+  - Thư viện vnfinancialdata chỉ có HOSE/HNX và chỉ các mã ĐANG niêm yết (thiếu mã đã hủy niêm yết),
+    nên tỷ lệ rủi ro thấp (khoảng 2-4%/năm) và có thiên lệch sống sót. Dùng file Excel đủ sàn sẽ khắc phục.
+  - Mã mới niêm yết chưa có trong nganh_icb.csv sẽ hiện "Chưa phân ngành"; có thể thêm dòng vào nganh_icb.csv.
+  - Năm 2025 chưa có nhãn (cần số liệu 2026), nên chỉ có điểm dự báo cho 2026.

@@ -1,0 +1,28 @@
+{
+ "years": [
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "library_years": [
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "sample": "HOSE/HNX",
+ "risk_min_flags": 2,
+ "source_by_year": {
+  "2020": "vnfinancialdata 0.1.0",
+  "2021": "vnfinancialdata 0.1.0",
+  "2022": "vnfinancialdata 0.1.0",
+  "2023": "vnfinancialdata 0.1.0",
+  "2024": "vnfinancialdata 0.1.0",
+  "2025": "vnfinancialdata 0.1.0"
+ }
+}

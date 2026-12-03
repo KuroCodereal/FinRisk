@@ -1,0 +1,9 @@
+﻿buoc,gia_tri
+"1. Dòng đọc vào (mọi ngành, mọi năm)",4147
+2. Sau khi bỏ dòng trùng mã-năm,4147
+2b. Mã đổi ngành giữa các năm (dùng ngành mới nhất),0
+"3. Dòng chưa có ngành (giữ lại, ghi 'Chưa phân ngành')",0
+4. Sau khi loại ngân hàng / dịch vụ tài chính / bảo hiểm,3788
+5. Tổng tài sản <= 0 chuyển thành thiếu,0
+6. Sau khi bỏ dòng không có số liệu bảng cân đối,3788
+7. Mẫu cuối (chỉ HOSE/HNX cho đồng nhất),3788
