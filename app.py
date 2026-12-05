@@ -14,45 +14,46 @@ import streamlit as st
 from streamlit import config as st_config
 
 # Luôn dùng giao diện nền trắng, sidebar xanh than (kể cả khi máy đang để dark mode), không cần file config.toml
-THEME = {"theme.base": "light", "theme.primaryColor": "#1d4e89", "theme.backgroundColor": "#ffffff",
-         "theme.secondaryBackgroundColor": "#f5f7fa", "theme.textColor": "#1a2b42"}
+THEME = {"theme.base": "light", "theme.primaryColor": "#1565a8", "theme.backgroundColor": "#ffffff",
+         "theme.secondaryBackgroundColor": "#f5f7fa", "theme.textColor": "#0f172a"}
 if st_config.get_option("theme.base") != "light":
     for key, value in THEME.items():
         st_config.set_option(key, value)
     st.rerun()
 
 OUT = "outputs"
-GREEN, RED, LIGHT, PALE = "#1d4e89", "#d9737a", "#9db8d8", "#c9d8ea"
+GREEN, RED, LIGHT, PALE = "#1565a8", "#d9737a", "#9db8d8", "#c9d8ea"
 ALL = "Tất cả"
 
 st.set_page_config(page_title="Dashboard cảnh báo sớm rủi ro tài chính", layout="wide")
 st.markdown("""<style>
-@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500&display=swap');
-.stApp{background:#ffffff;color:#1a2b42;font-family:Barlow,system-ui,sans-serif}
-.stApp p,.stApp label,.stApp input,.stApp span:not([data-testid="stIconMaterial"]),.stApp div{font-family:Barlow,system-ui,sans-serif}
-[data-baseweb="input"]:focus-within,[data-baseweb="select"]>div:focus-within{border-color:#1d4e89!important}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap');
+.stApp{background:#ffffff;color:#0f172a;font-family:Inter,system-ui,sans-serif}
+.stApp p,.stApp label,.stApp input,.stApp span:not([data-testid="stIconMaterial"]),.stApp div{font-family:Inter,system-ui,sans-serif}
+[data-baseweb="input"]:focus-within,[data-baseweb="select"]>div:focus-within{border-color:#1565a8!important}
 .block-container{padding-top:1.6rem;max-width:1500px}
-h1{color:#1d4e89!important;font:600 32px Barlow,sans-serif!important;margin:0!important}
-h3{color:#1d4e89!important;font:500 18px Barlow,sans-serif!important;margin:0 0 6px!important;padding:0!important}
-[data-testid="stSidebar"]{background:linear-gradient(180deg,#0f2342 0%,#14305a 100%)}
+h1{color:#1565a8!important;font:600 32px Inter,sans-serif!important;margin:0!important}
+h3{color:#1565a8!important;font:500 18px Inter,sans-serif!important;margin:0 0 6px!important;padding:0!important}
+[data-testid="stSidebar"]{background:linear-gradient(180deg,#05080d 0%,#05080d 100%)}
 [data-testid="stSidebar"] *{color:#fff!important}
-.lg{font:500 34px Fraunces,Georgia,serif;text-align:center;margin:8px 0 36px}
+.lg{font:700 28px Inter,sans-serif;text-align:center;margin:8px 0 36px}
 .nv{font-size:13px;letter-spacing:.35em;text-align:center;opacity:.85;margin-bottom:10px}
 .nav a{display:block;text-decoration:none;padding:13px 22px;border-radius:10px;font-weight:500;opacity:.92}
-.nav a:hover{background:rgba(255,255,255,.18);opacity:1}
+.nav a:hover{background:rgba(255,255,255,.10);opacity:1}
+[data-testid="stSidebar"]{border-right:1px solid #111827}
 .sbf{font-size:13px;opacity:.9;line-height:1.6;margin-top:40px}
-[class*="st-key-card"]{background:#ffffff;border:1px solid #e3e8ef;border-radius:20px;padding:16px 18px 8px;box-shadow:0 6px 20px -14px rgba(26,43,66,.35)}
+[class*="st-key-card"]{background:#ffffff;border:1px solid #e5e7eb;border-radius:20px;padding:16px 18px 8px;box-shadow:0 6px 20px -14px rgba(15,23,42,.25)}
 .kp{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:4px 0 14px}
 @media(max-width:1100px){.kp{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}}
-button[data-variant="segmented_control"]{border-color:#e3e8ef!important;background:#e6eef8!important;color:#1a2b42!important}
-button[data-variant="segmented_control"][aria-checked="true"]{background:#1d4e89!important;color:#fff!important;border-color:#1d4e89!important}
-.stButton button,.stDownloadButton button{background:#e6eef8!important;border:0!important;color:#1a2b42!important}
-[data-baseweb="select"]>div,.stTextInput input{background:#ffffff!important;border-color:#e3e8ef!important}
-.kc{border:1px solid #d5e1f0;border-radius:20px;padding:16px 18px;background:linear-gradient(135deg,#dbe7f5,#f1f6fc)}
+button[data-variant="segmented_control"]{border-color:#e5e7eb!important;background:#e6eef8!important;color:#0f172a!important}
+button[data-variant="segmented_control"][aria-checked="true"]{background:#1565a8!important;color:#fff!important;border-color:#1565a8!important}
+.stButton button,.stDownloadButton button{background:#e6eef8!important;border:0!important;color:#0f172a!important}
+[data-baseweb="select"]>div,.stTextInput input{background:#ffffff!important;border-color:#e5e7eb!important}
+.kc{border:1px solid #d5e1f0;border-radius:20px;padding:16px 18px;background:linear-gradient(135deg,#ffffff,#f3f8fd)}
 .kl{letter-spacing:.18em;font-size:12.5px;font-weight:500;text-transform:uppercase}
-.kv{font:600 32px/1.2 Barlow,sans-serif;margin:4px 0 10px}
+.kv{font:700 30px/1.2 'JetBrains Mono',monospace;margin:4px 0 10px}
 .kr{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px}
-.pill{border:1px solid #1d4e89;border-radius:8px;padding:0 8px;font-size:12px}
+.pill{border:1px solid #1565a8;border-radius:8px;padding:0 8px;font-size:12px}
 .dl{margin-left:auto;border-radius:8px;padding:2px 10px;font-weight:600;color:#fff}
 .dl.g{background:#2e7d4f}.dl.b{background:#a8434c}.dl.n{background:#8a97a8}
 .ct{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
@@ -61,11 +62,11 @@ button[data-variant="segmented_control"][aria-checked="true"]{background:#1d4e89
 .br{display:flex;align-items:center;gap:10px;margin:13px 0}
 .bn{width:52px;text-align:right;font-size:13px;color:#6b7a90;font-weight:600}
 .bt{flex:1;position:relative;height:30px;background:#e6eef8;border-radius:4px}
-.bt i{position:absolute;inset:0 auto 0 0;background:#1d4e89;border-radius:4px}
-.bt b{position:absolute;right:8px;top:5px;color:#1a2b42;font-size:13px}
+.bt i{position:absolute;inset:0 auto 0 0;background:#1565a8;border-radius:4px}
+.bt b{position:absolute;right:8px;top:5px;color:#0f172a;font-size:13px}
 .bt b.w{color:#fff}
-[data-baseweb="tab-highlight"]{background:#1d4e89!important}
-button[role="tab"][aria-selected="true"] p{color:#1d4e89!important;font-weight:600}
+[data-baseweb="tab-highlight"]{background:#1565a8!important}
+button[role="tab"][aria-selected="true"] p{color:#1565a8!important;font-weight:600}
 .nt{font-size:12.5px;color:#6b7a90;margin:4px 0 10px}
 </style>""", unsafe_allow_html=True)
 
@@ -98,7 +99,7 @@ P = D["panel"].assign(cum=lambda d: d.Cluster.map(NAMES))
 S = D["scores"].assign(cum=lambda d: d.Cluster.map(NAMES))
 YEARS = sorted(P.year.unique())
 LAST = YEARS[-1]
-_others = iter(["#1d4e89", "#3a7ca5", "#e9a94b", "#4f86d6", "#9db8d8", "#8a6fb8"])
+_others = iter(["#1565a8", "#1b8a9a", "#2a8a5e", "#d9822b", "#7b4fa0", "#9db8d8"])
 COLOR = {k: (RED if k == HI else next(_others)) for k in NAMES}   # cụm rủi ro cao luôn màu đỏ
 
 
@@ -122,11 +123,11 @@ def delta(a, b, inverse=False, pp=False):
 def style(fig, h=300, legend=True):
     fig.update_layout(height=h, margin=dict(l=8, r=8, t=8, b=8), paper_bgcolor="rgba(0,0,0,0)",
                       plot_bgcolor="rgba(0,0,0,0)", showlegend=legend,
-                      font=dict(family="Barlow, system-ui, sans-serif", color="#1a2b42", size=13),
+                      font=dict(family="Inter, system-ui, sans-serif", color="#0f172a", size=13),
                       legend=dict(orientation="h", y=-0.12, yanchor="top", x=0.5, xanchor="center", title=None),
-                      hoverlabel=dict(font_family="Barlow, system-ui, sans-serif"))
-    fig.update_xaxes(showgrid=False, linecolor="#e3e8ef", automargin=True)
-    fig.update_yaxes(gridcolor="#e3e8ef", zeroline=False, automargin=True, ticklabelstandoff=6)
+                      hoverlabel=dict(font_family="Inter, system-ui, sans-serif"))
+    fig.update_xaxes(showgrid=False, linecolor="#e5e7eb", automargin=True)
+    fig.update_yaxes(gridcolor="#e5e7eb", zeroline=False, automargin=True, ticklabelstandoff=6)
     return fig
 
 
@@ -278,7 +279,7 @@ with c5, st.container(key="card_dr"):
     fig = go.Figure()
     fig.add_bar(y=g.index, x=gp * 100, name=f"{Y - 1}", orientation="h", marker_color=PALE)
     fig.add_bar(y=g.index, x=g * 100, name=f"{Y}", orientation="h", marker_color=GREEN)
-    fig.update_xaxes(ticksuffix="%", gridcolor="#e3e8ef")
+    fig.update_xaxes(ticksuffix="%", gridcolor="#e5e7eb")
     fig.update_yaxes(tickfont=dict(size=11), gridcolor="rgba(0,0,0,0)")
     chart(fig, 300)
 
@@ -315,7 +316,7 @@ with c6, st.container(key="card_rate"):
     title("Tỷ lệ rủi ro năm sau theo năm", d5)
     fig = go.Figure()
     fig.add_scatter(x=ly, y=r_all, name="Tất cả doanh nghiệp", mode="lines+markers", fill="tozeroy",
-                    fillcolor="rgba(29,78,137,.12)", line=dict(color=GREEN, width=3, shape="spline"))
+                    fillcolor="rgba(21,101,168,.12)", line=dict(color=GREEN, width=3, shape="spline"))
     fig.add_scatter(x=ly, y=r_hi, name=NAMES[HI], mode="lines+markers", line=dict(color=RED, width=2, dash="dash", shape="spline"))
     fig.update_layout(yaxis=dict(ticksuffix="%"), xaxis=dict(tickmode="array", tickvals=ly), hovermode="x unified")
     chart(fig, 330)
