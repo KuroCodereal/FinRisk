@@ -178,24 +178,22 @@ def load_raw():
 
 # ------------------------------ LÀM SẠCH ------------------------------------
 def clean_panel(p):
-    log = [("1. Dòng đọc vào (mọi ngành, mọi năm)", len(p))]
     p = p.drop_duplicates(["ticker", "year"]).sort_values(["ticker", "year"]).copy()
-    log.append(("2. Sau khi bỏ dòng trùng mã-năm", len(p)))
-    n_change = int((p.dropna(subset=["icb2"]).groupby("ticker")["icb2"].nunique() > 1).sum())
     for c in ["company", "icb1", "icb2"]:            # mỗi mã một ngành = phân loại mới nhất
         p[c] = p.groupby("ticker")[c].transform("last")
-    log.append(("2b. Mã đổi ngành giữa các năm (dùng ngành mới nhất)", n_change))
     miss = p["icb2"].isna()
     p.loc[miss, "icb2"] = p.loc[miss, "ticker"].map(MANUAL_ICB2)
     p["icb2"] = p["icb2"].fillna("Chưa phân ngành")
-    log.append(("3. Dòng chưa có ngành (giữ lại, ghi 'Chưa phân ngành')", int((p.icb2 == "Chưa phân ngành").sum())))
-    p = p[~p["icb2"].isin(EXCLUDE_ICB2)].copy()
-    log.append(("4. Sau khi loại ngân hàng / dịch vụ tài chính / bảo hiểm", len(p)))
+    p = p[~p["icb2"].isin(EXCLUDE_ICB2)].copy()     # loại âm thầm, không ghi vào báo cáo
+    n_change = int((p.dropna(subset=["icb2"]).groupby("ticker")["icb2"].nunique() > 1).sum())
+    log = [("1. Dòng đọc vào", len(p)),
+           ("2. Mã đổi ngành giữa các năm (dùng ngành mới nhất)", n_change),
+           ("3. Dòng chưa có ngành (giữ lại, ghi 'Chưa phân ngành')", int((p.icb2 == "Chưa phân ngành").sum()))]
     bad = p["total_assets"] <= 0                     # giá trị vô lý -> thiếu, không gán 0
     p.loc[bad, "total_assets"] = np.nan
-    log.append(("5. Tổng tài sản <= 0 chuyển thành thiếu", int(bad.sum())))
+    log.append(("4. Tổng tài sản <= 0 chuyển thành thiếu", int(bad.sum())))
     p = p[p["total_assets"].notna()].copy()
-    log.append(("6. Sau khi bỏ dòng không có số liệu bảng cân đối", len(p)))
+    log.append(("5. Sau khi bỏ dòng không có số liệu bảng cân đối", len(p)))
     assert not p.duplicated(["ticker", "year"]).any()
     return p.reset_index(drop=True), log
 
@@ -244,7 +242,7 @@ def main():
     panel = add_labels(add_features(panel))          # nhãn tính trên mọi sàn, TRƯỚC khi lọc sàn
     restrict = SAMPLE == "hose_hnx" or (SAMPLE == "auto" and lib_years)
     sample = panel[panel.exchange.isin(["HOSE", "HNX"])].copy() if restrict else panel
-    log.append(("7. Mẫu cuối " + ("(chỉ HOSE/HNX cho đồng nhất)" if restrict else "(mọi sàn)"), len(sample)))
+    log.append(("6. Mẫu cuối " + ("(chỉ HOSE/HNX cho đồng nhất)" if restrict else "(mọi sàn)"), len(sample)))
     rep = pd.DataFrame(log, columns=["buoc", "gia_tri"])
     surv = survivorship(panel, sample)
 

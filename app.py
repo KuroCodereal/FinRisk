@@ -13,60 +13,60 @@ import plotly.graph_objects as go
 import streamlit as st
 from streamlit import config as st_config
 
-# Luôn dùng giao diện sáng màu kem/xanh (kể cả khi máy đang để dark mode), không cần file config.toml
-THEME = {"theme.base": "light", "theme.primaryColor": "#2f5d4a", "theme.backgroundColor": "#f3eedf",
-         "theme.secondaryBackgroundColor": "#fbf8ef", "theme.textColor": "#1f3a2f"}
+# Luôn dùng giao diện nền trắng, sidebar xanh than (kể cả khi máy đang để dark mode), không cần file config.toml
+THEME = {"theme.base": "light", "theme.primaryColor": "#1d4e89", "theme.backgroundColor": "#ffffff",
+         "theme.secondaryBackgroundColor": "#f5f7fa", "theme.textColor": "#1a2b42"}
 if st_config.get_option("theme.base") != "light":
     for key, value in THEME.items():
         st_config.set_option(key, value)
     st.rerun()
 
 OUT = "outputs"
-GREEN, RED, LIGHT, PALE = "#2f5d4a", "#d9737a", "#9fc5b0", "#bcd6c7"
+GREEN, RED, LIGHT, PALE = "#1d4e89", "#d9737a", "#9db8d8", "#c9d8ea"
 ALL = "Tất cả"
 
 st.set_page_config(page_title="Dashboard cảnh báo sớm rủi ro tài chính", layout="wide")
 st.markdown("""<style>
 @import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500&display=swap');
-.stApp{background:#f3eedf;color:#1f3a2f;font-family:Barlow,system-ui,sans-serif}
+.stApp{background:#ffffff;color:#1a2b42;font-family:Barlow,system-ui,sans-serif}
 .stApp p,.stApp label,.stApp input,.stApp span:not([data-testid="stIconMaterial"]),.stApp div{font-family:Barlow,system-ui,sans-serif}
-[data-baseweb="input"]:focus-within,[data-baseweb="select"]>div:focus-within{border-color:#2f5d4a!important}
+[data-baseweb="input"]:focus-within,[data-baseweb="select"]>div:focus-within{border-color:#1d4e89!important}
 .block-container{padding-top:1.6rem;max-width:1500px}
-h1{color:#2f5d4a!important;font:600 32px Barlow,sans-serif!important;margin:0!important}
-h3{color:#2f5d4a!important;font:500 18px Barlow,sans-serif!important;margin:0 0 6px!important;padding:0!important}
-[data-testid="stSidebar"]{background:linear-gradient(180deg,#2a5744 0%,#4a8269 55%,#86b59f 100%)}
+h1{color:#1d4e89!important;font:600 32px Barlow,sans-serif!important;margin:0!important}
+h3{color:#1d4e89!important;font:500 18px Barlow,sans-serif!important;margin:0 0 6px!important;padding:0!important}
+[data-testid="stSidebar"]{background:linear-gradient(180deg,#0f2342 0%,#14305a 100%)}
 [data-testid="stSidebar"] *{color:#fff!important}
 .lg{font:500 34px Fraunces,Georgia,serif;text-align:center;margin:8px 0 36px}
 .nv{font-size:13px;letter-spacing:.35em;text-align:center;opacity:.85;margin-bottom:10px}
 .nav a{display:block;text-decoration:none;padding:13px 22px;border-radius:10px;font-weight:500;opacity:.92}
 .nav a:hover{background:rgba(255,255,255,.18);opacity:1}
 .sbf{font-size:13px;opacity:.9;line-height:1.6;margin-top:40px}
-[class*="st-key-card"]{background:#fbf8ef;border-radius:20px;padding:16px 18px 8px;box-shadow:0 6px 20px -14px rgba(31,58,47,.5)}
+[class*="st-key-card"]{background:#ffffff;border:1px solid #e3e8ef;border-radius:20px;padding:16px 18px 8px;box-shadow:0 6px 20px -14px rgba(26,43,66,.35)}
 .kp{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:4px 0 14px}
 @media(max-width:1100px){.kp{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}}
-button[data-variant="segmented_control"]{border-color:#e3dbc5!important;background:#d7e8de!important;color:#1f3a2f!important}
-button[data-variant="segmented_control"][aria-checked="true"]{background:#2f5d4a!important;color:#fff!important;border-color:#2f5d4a!important}
-.stButton button,.stDownloadButton button{background:#f4e9b8!important;border:0!important;color:#3a3410!important}
-[data-baseweb="select"]>div,.stTextInput input{background:#fbf8ef!important;border-color:#e3dbc5!important}
-.kc{border-radius:20px;padding:16px 18px;background:linear-gradient(135deg,#8fb8a2,#d3e6da)}
+button[data-variant="segmented_control"]{border-color:#e3e8ef!important;background:#e6eef8!important;color:#1a2b42!important}
+button[data-variant="segmented_control"][aria-checked="true"]{background:#1d4e89!important;color:#fff!important;border-color:#1d4e89!important}
+.stButton button,.stDownloadButton button{background:#e6eef8!important;border:0!important;color:#1a2b42!important}
+[data-baseweb="select"]>div,.stTextInput input{background:#ffffff!important;border-color:#e3e8ef!important}
+.kc{border:1px solid #d5e1f0;border-radius:20px;padding:16px 18px;background:linear-gradient(135deg,#dbe7f5,#f1f6fc)}
 .kl{letter-spacing:.18em;font-size:12.5px;font-weight:500;text-transform:uppercase}
 .kv{font:600 32px/1.2 Barlow,sans-serif;margin:4px 0 10px}
 .kr{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px}
-.pill{border:1px solid #2f5d4a;border-radius:8px;padding:0 8px;font-size:12px}
+.pill{border:1px solid #1d4e89;border-radius:8px;padding:0 8px;font-size:12px}
 .dl{margin-left:auto;border-radius:8px;padding:2px 10px;font-weight:600;color:#fff}
-.dl.g{background:#235441}.dl.b{background:#a8434c}.dl.n{background:#8a9a92}
+.dl.g{background:#2e7d4f}.dl.b{background:#a8434c}.dl.n{background:#8a97a8}
 .ct{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
-.bd{background:#d7e8de;border-radius:12px;padding:5px 12px;font-weight:600;white-space:nowrap;font-size:14px}
-.bd small{font-weight:500;letter-spacing:.12em;color:#6b7a6c;margin-left:6px;font-size:10.5px}
+.bd{background:#e6eef8;border-radius:12px;padding:5px 12px;font-weight:600;white-space:nowrap;font-size:14px}
+.bd small{font-weight:500;letter-spacing:.12em;color:#6b7a90;margin-left:6px;font-size:10.5px}
 .br{display:flex;align-items:center;gap:10px;margin:13px 0}
-.bn{width:52px;text-align:right;font-size:13px;color:#6b7a6c;font-weight:600}
-.bt{flex:1;position:relative;height:30px;background:#d7e8de;border-radius:4px}
-.bt i{position:absolute;inset:0 auto 0 0;background:#2f5d4a;border-radius:4px}
-.bt b{position:absolute;right:8px;top:5px;color:#1f3a2f;font-size:13px}
+.bn{width:52px;text-align:right;font-size:13px;color:#6b7a90;font-weight:600}
+.bt{flex:1;position:relative;height:30px;background:#e6eef8;border-radius:4px}
+.bt i{position:absolute;inset:0 auto 0 0;background:#1d4e89;border-radius:4px}
+.bt b{position:absolute;right:8px;top:5px;color:#1a2b42;font-size:13px}
 .bt b.w{color:#fff}
-[data-baseweb="tab-highlight"]{background:#2f5d4a!important}
-button[role="tab"][aria-selected="true"] p{color:#2f5d4a!important;font-weight:600}
-.nt{font-size:12.5px;color:#6b7a6c;margin:4px 0 10px}
+[data-baseweb="tab-highlight"]{background:#1d4e89!important}
+button[role="tab"][aria-selected="true"] p{color:#1d4e89!important;font-weight:600}
+.nt{font-size:12.5px;color:#6b7a90;margin:4px 0 10px}
 </style>""", unsafe_allow_html=True)
 
 
@@ -88,13 +88,17 @@ except FileNotFoundError:
     st.stop()
 
 M = D["meta"]
+_FIN = ["Ngân hàng", "Dịch vụ tài chính", "Bảo hiểm"]   # không hiển thị trên web
+for _k in ("panel", "scores"):
+    D[_k] = D[_k][~D[_k].icb2.isin(_FIN)]
+D["clean"] = D["clean"][~D["clean"].iloc[:, 0].astype(str).str.contains("ngân hàng|tài chính|bảo hiểm", case=False)]
 NAMES = {int(k): v for k, v in M["cluster_names"].items()}
 HI = int(M["high_risk_cluster"])
 P = D["panel"].assign(cum=lambda d: d.Cluster.map(NAMES))
 S = D["scores"].assign(cum=lambda d: d.Cluster.map(NAMES))
 YEARS = sorted(P.year.unique())
 LAST = YEARS[-1]
-_others = iter(["#2f5d4a", "#6fa88a", "#e9a94b", "#4f86d6", "#9fc5b0", "#8a6fb8"])
+_others = iter(["#1d4e89", "#3a7ca5", "#e9a94b", "#4f86d6", "#9db8d8", "#8a6fb8"])
 COLOR = {k: (RED if k == HI else next(_others)) for k in NAMES}   # cụm rủi ro cao luôn màu đỏ
 
 
@@ -118,11 +122,11 @@ def delta(a, b, inverse=False, pp=False):
 def style(fig, h=300, legend=True):
     fig.update_layout(height=h, margin=dict(l=8, r=8, t=8, b=8), paper_bgcolor="rgba(0,0,0,0)",
                       plot_bgcolor="rgba(0,0,0,0)", showlegend=legend,
-                      font=dict(family="Barlow, system-ui, sans-serif", color="#1f3a2f", size=13),
+                      font=dict(family="Barlow, system-ui, sans-serif", color="#1a2b42", size=13),
                       legend=dict(orientation="h", y=-0.12, yanchor="top", x=0.5, xanchor="center", title=None),
                       hoverlabel=dict(font_family="Barlow, system-ui, sans-serif"))
-    fig.update_xaxes(showgrid=False, linecolor="#e3dbc5", automargin=True)
-    fig.update_yaxes(gridcolor="#e3dbc5", zeroline=False, automargin=True, ticklabelstandoff=6)
+    fig.update_xaxes(showgrid=False, linecolor="#e3e8ef", automargin=True)
+    fig.update_yaxes(gridcolor="#e3e8ef", zeroline=False, automargin=True, ticklabelstandoff=6)
     return fig
 
 
@@ -274,7 +278,7 @@ with c5, st.container(key="card_dr"):
     fig = go.Figure()
     fig.add_bar(y=g.index, x=gp * 100, name=f"{Y - 1}", orientation="h", marker_color=PALE)
     fig.add_bar(y=g.index, x=g * 100, name=f"{Y}", orientation="h", marker_color=GREEN)
-    fig.update_xaxes(ticksuffix="%", gridcolor="#e3dbc5")
+    fig.update_xaxes(ticksuffix="%", gridcolor="#e3e8ef")
     fig.update_yaxes(tickfont=dict(size=11), gridcolor="rgba(0,0,0,0)")
     chart(fig, 300)
 
@@ -287,7 +291,7 @@ with st.container(key="card_kmeans"):
         fig.add_scatter(x=ks.K, y=ks.Silhouette, name="Silhouette", mode="lines+markers", line=dict(color=GREEN, width=3))
         fig.add_scatter(x=ks.K, y=ks.Inertia, name="Inertia (Elbow)", yaxis="y2", mode="lines+markers",
                         line=dict(color=RED, dash="dash"))
-        fig.add_vline(x=M["K"], line=dict(color="#6b7a6c", dash="dot"))
+        fig.add_vline(x=M["K"], line=dict(color="#6b7a90", dash="dot"))
         fig.update_layout(yaxis2=dict(overlaying="y", side="right", showgrid=False), xaxis=dict(dtick=1, title="K"))
         chart(fig, 280)
     with k2:
@@ -311,7 +315,7 @@ with c6, st.container(key="card_rate"):
     title("Tỷ lệ rủi ro năm sau theo năm", d5)
     fig = go.Figure()
     fig.add_scatter(x=ly, y=r_all, name="Tất cả doanh nghiệp", mode="lines+markers", fill="tozeroy",
-                    fillcolor="rgba(47,93,74,.12)", line=dict(color=GREEN, width=3, shape="spline"))
+                    fillcolor="rgba(29,78,137,.12)", line=dict(color=GREEN, width=3, shape="spline"))
     fig.add_scatter(x=ly, y=r_hi, name=NAMES[HI], mode="lines+markers", line=dict(color=RED, width=2, dash="dash", shape="spline"))
     fig.update_layout(yaxis=dict(ticksuffix="%"), xaxis=dict(tickmode="array", tickvals=ly), hovermode="x unified")
     chart(fig, 330)
@@ -357,7 +361,7 @@ with c8, st.container(key="card_auc"):
         g = cm[cm.mo_hinh == mn]
         fig.add_bar(x=[f"{a}→{b}" for a, b in zip(g.nam_dau_vao, g.du_bao_nam)], y=g.ROC_AUC, name=mn,
                     marker_color=[LIGHT, RED, GREEN][i % 3], hovertemplate="%{y:.3f}<extra>" + mn + "</extra>")
-    fig.add_hline(y=0.5, line=dict(color="#6b7a6c", dash="dot"))
+    fig.add_hline(y=0.5, line=dict(color="#6b7a90", dash="dot"))
     fig.update_layout(yaxis=dict(range=[0.4, 1]), bargap=0.25)
     chart(fig, 320)
 
@@ -384,10 +388,10 @@ with c10, st.container(key="card_coef"):
     fig = go.Figure(go.Scatter(
         x=cf.he_so_1SD, y=cf.bien, mode="markers", marker=dict(size=11, color=np.where(cf.y_nghia_95 == "có", GREEN, LIGHT)),
         error_x=dict(type="data", symmetric=False, array=cf.ci_cao - cf.he_so_1SD, arrayminus=cf.he_so_1SD - cf.ci_thap,
-                     color="#6b7a6c"),
+                     color="#6b7a90"),
         customdata=np.stack([cf.dau_gia_thuyet.fillna(""), cf.so_voi_gia_thuyet.fillna(""), cf.y_nghia_95], axis=1),
         hovertemplate="%{y}: %{x:.3f}<br>Giả thuyết %{customdata[0]} → %{customdata[1]}<br>Ý nghĩa 95%: %{customdata[2]}<extra></extra>"))
-    fig.add_vline(x=0, line=dict(color="#6b7a6c", dash="dot"))
+    fig.add_vline(x=0, line=dict(color="#6b7a90", dash="dot"))
     chart(fig, 330, legend=False)
     st.markdown('<p class="nt">Hệ số &gt; 0: tăng 1 độ lệch chuẩn làm tăng khả năng rủi ro năm sau. '
                 'Chấm đậm = có ý nghĩa 95% (khoảng tin cậy không chứa 0).</p>', unsafe_allow_html=True)
@@ -397,7 +401,7 @@ with c11, st.container(key="card_imp"):
     title(f"Độ quan trọng hoán vị ({im.mo_hinh.iloc[0]}, năm kiểm tra {im.nam_kiem_tra.iloc[0]})")
     fig = go.Figure(go.Bar(x=im.giam_PR_AUC, y=im.bien, orientation="h",
                            marker_color=np.where(im.giam_PR_AUC > 0, GREEN, LIGHT),
-                           error_x=dict(type="data", array=im.do_lech, color="#6b7a6c"),
+                           error_x=dict(type="data", array=im.do_lech, color="#6b7a90"),
                            hovertemplate="%{y}: PR-AUC giảm %{x:.4f}<extra></extra>"))
     chart(fig, 330, legend=False)
     st.markdown('<p class="nt">PR-AUC giảm bao nhiêu khi xáo trộn ngẫu nhiên biến đó; càng lớn thì mô hình càng dựa vào biến.</p>',
